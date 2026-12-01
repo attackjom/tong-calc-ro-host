@@ -8,11 +8,32 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <link id="theme-css" rel="stylesheet" type="text/css" href="assets/layout/styles/theme/vela-green/theme.css">
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1347571462452425" crossorigin="anonymous"></script>
+    <script>
+      // Apply the saved display mode before the application renders any images.
+      try {
+        if (localStorage.getItem('minimalMode') === 'true') {
+          document.documentElement.classList.add('minimal-mode');
+          const minimalTheme = document.createElement('link');
+          minimalTheme.id = 'minimal-theme-css';
+          minimalTheme.rel = 'stylesheet';
+          minimalTheme.href = 'assets/minimal-theme/theme.css';
+          document.head.appendChild(minimalTheme);
+        }
+      } catch (_) {}
+    </script>
+    <script>
+      if (!document.documentElement.classList.contains('minimal-mode')) {
+        const ads = document.createElement('script');
+        ads.async = true;
+        ads.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1347571462452425';
+        ads.crossOrigin = 'anonymous';
+        document.head.appendChild(ads);
+      }
+    </script>
   <style>@-webkit-keyframes p-fadein{0%{opacity:0}to{opacity:1}}@-webkit-keyframes p-icon-spin{0%{-webkit-transform:rotate(0);transform:rotate(0)}to{-webkit-transform:rotate(359deg);transform:rotate(359deg)}}@-webkit-keyframes fa-spin{0%{-webkit-transform:rotate(0deg);transform:rotate(0)}to{-webkit-transform:rotate(359deg);transform:rotate(359deg)}}*{box-sizing:border-box}html{height:100%;font-size:14px}body{font-family:var(--font-family);color:var(--text-color);background-color:var(--surface-ground);margin:0;padding:0;min-height:100%;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
-</style><link rel="stylesheet" href="styles.5KA6HFJA.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="styles.5KA6HFJA.css"></noscript><link rel="modulepreload" href="chunk-FLORIC7X.js"><link rel="modulepreload" href="chunk-4QSBOZJA.js"><link rel="modulepreload" href="chunk-FAYI5W2F.js"><link rel="modulepreload" href="chunk-B64QI4OL.js"><link rel="modulepreload" href="chunk-QDKH3UGX.js"></head>
+</style><link rel="stylesheet" href="styles.PYQJLL7P.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="styles.PYQJLL7P.css"></noscript><link rel="modulepreload" href="chunk-7UFGV36S.js"><link rel="modulepreload" href="chunk-PUHWGQLK.js"><link rel="modulepreload" href="chunk-FAYI5W2F.js"><link rel="modulepreload" href="chunk-B64QI4OL.js"><link rel="modulepreload" href="chunk-QDKH3UGX.js"></head>
 
   <body>
     <app-root></app-root>
-  <script src="polyfills.AFW2LLU2.js" type="module"></script><script src="scripts.4FWRIP5I.js" defer></script><script src="main.ISNQ352E.js" type="module"></script></body>
+  <script src="polyfills.AFW2LLU2.js" type="module"></script><script src="scripts.4FWRIP5I.js" defer></script><script src="main.3LP6FEGK.js" type="module"></script></body>
 </html>

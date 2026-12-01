@@ -1,0 +1,397 @@
+// Keep this mode global so overlays appended to body also use the plain style.
+html.minimal-mode {
+  color-scheme: light;
+  --surface-ground: #ffffff;
+  --surface-card: #ffffff;
+  --surface-overlay: #ffffff;
+  --surface-border: #d1d5db;
+  --text-color: #374151;
+  --text-color-secondary: #6b7280;
+  --primary-color: #64748b !important;
+  --primary-color-text: #ffffff !important;
+  --highlight-bg: #e5e7eb !important;
+  --highlight-text-color: #374151 !important;
+  --focus-ring: 0 0 0 1px #64748b !important;
+  --minimal-font-size: max(12px, 0.9rem);
+
+  body,
+  body .p-component,
+  body .p-inputtext,
+  body .p-inputgroup-addon,
+  body .p-button .p-button-label,
+  body .language-dropdown,
+  body .skill-trigger,
+  body .skill-name,
+  body .skill-level,
+  body .detached-launch-button,
+  body .app-instant-tooltip {
+    font-size: var(--minimal-font-size) !important;
+  }
+
+  body .app-instant-tooltip {
+    line-height: 1.4 !important;
+  }
+
+  body .layout-topbar .pi,
+  body .detached-launch-button .pi {
+    font-size: 0.9rem !important;
+  }
+
+  body .p-cascadeselect {
+    height: 1.9rem;
+    min-width: 0;
+  }
+
+  body .p-cascadeselect .p-cascadeselect-label {
+    padding: 0.2rem 0.4rem !important;
+    line-height: 1.3;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  body .p-cascadeselect.p-cascadeselect-clearable .p-cascadeselect-label {
+    padding-right: 1.5rem !important;
+  }
+
+  body .p-cascadeselect .p-cascadeselect-trigger {
+    width: 1.75rem;
+  }
+
+  body .p-cascadeselect .p-cascadeselect-clear-icon {
+    right: 1.75rem;
+    width: 0.75rem;
+    height: 0.75rem;
+    margin-top: -0.375rem;
+  }
+
+  body .p-cascadeselect-panel .p-cascadeselect-item-content {
+    padding: 0.25rem 0.5rem;
+  }
+
+  .layout-wrapper {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .layout-wrapper > app-topbar {
+    display: block;
+    position: sticky;
+    top: 0;
+    z-index: 997;
+  }
+
+  body .layout-main-container {
+    flex: 1;
+    min-height: 0;
+    padding: 0.5rem !important;
+  }
+
+  body .layout-topbar {
+    position: relative;
+    min-width: 0 !important;
+    height: auto;
+    min-height: 2.5rem;
+    padding: 0.25rem 0.5rem;
+    gap: 0.25rem;
+    flex-wrap: wrap;
+  }
+
+  body .layout-topbar .router-link {
+    top: 0 !important;
+    padding: 0 !important;
+  }
+
+  body .layout-topbar .p-tabmenu .p-tabmenu-nav .p-menuitem-link {
+    padding: 0.3rem 0.5rem !important;
+    border-width: 0 0 2px !important;
+  }
+
+  body .layout-topbar-menu {
+    max-width: 100%;
+    min-width: 0;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem;
+  }
+
+  body .layout-topbar-menu > .flex {
+    margin: 0 !important;
+    flex-wrap: wrap;
+    gap: 0.25rem !important;
+  }
+
+  body .layout-topbar .p-button,
+  body .layout-topbar .language-dropdown,
+  body .p-inputgroup > .p-button,
+  body .p-inputgroup > input.p-inputtext,
+  body .dropdown-joblist .p-dropdown,
+  body .p-splitbutton .p-button,
+  body .p-multiselect {
+    height: 1.9rem;
+    min-height: 0;
+  }
+
+  body .p-inputgroup > .p-button.p-button-icon-only,
+  body .p-splitbutton .p-splitbutton-menubutton {
+    width: 1.9rem;
+    padding: 0;
+    flex-shrink: 0;
+  }
+
+  body .p-multiselect .p-multiselect-label {
+    padding: 0.2rem 0.4rem;
+    line-height: 1.3;
+  }
+
+  body .p-multiselect .p-multiselect-trigger {
+    width: 1.75rem;
+  }
+
+  body .p-multiselect.p-multiselect-clearable .p-multiselect-label {
+    padding-right: 1.5rem;
+  }
+
+  body .p-multiselect .p-multiselect-clear-icon {
+    right: 1.75rem;
+    width: 0.75rem;
+    height: 0.75rem;
+    margin-top: -0.375rem;
+  }
+
+  body .detached-panel-launchers {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.25rem;
+    margin-bottom: 0.25rem !important;
+  }
+
+  body .detached-panel-launchers .detached-launch-button {
+    height: 1.9rem;
+    padding: 0.2rem 0.5rem !important;
+  }
+
+  // Remove spacing reserved for icons that are never created in this mode.
+  body .item_template div {
+    margin-left: 0 !important;
+  }
+
+  .monster-image-column {
+    display: none !important;
+  }
+
+  .monster-stats-column {
+    width: 100% !important;
+  }
+
+  body .equipment-section {
+    margin-bottom: 3px;
+    padding: 2px;
+  }
+
+  body .equipment-section-labeled {
+    // Preserve room for floating labels above the input.
+    padding-top: 1.5rem;
+  }
+
+  body .p-dropdown .p-dropdown-label,
+  body .p-inputtext,
+  body .p-inputgroup-addon {
+    padding: 0.2rem 0.4rem !important;
+    line-height: 1.3;
+  }
+
+  body .p-inputgroup-addon {
+    width: auto !important;
+    min-width: 0 !important;
+    white-space: nowrap;
+  }
+
+  // Keep a dedicated space for clear buttons after compacting the input padding.
+  body .p-dropdown.p-dropdown-clearable .p-dropdown-label {
+    padding-right: 1.5rem !important;
+  }
+
+  body .p-dropdown .p-dropdown-trigger {
+    width: 1.75rem;
+  }
+
+  body .p-dropdown .p-dropdown-clear-icon {
+    right: 1.75rem;
+  }
+
+  body .skill-trigger {
+    padding-top: 0.2rem;
+    padding-bottom: 0.2rem;
+    line-height: 1.3;
+  }
+
+  body .p-button:not(.p-button-icon-only),
+  body .detached-panel-launchers .detached-launch-button {
+    padding: 0.3rem 0.5rem;
+    min-height: 0;
+    line-height: 1.3;
+  }
+
+  body .equipment-wrap-dropdown .p-dropdown-item,
+  body .p-listbox .p-listbox-item {
+    min-height: 0;
+    padding: 0.25rem 0.5rem;
+    line-height: 1.3;
+  }
+
+  body .skill-name {
+    padding: 0.25rem 0.5rem;
+  }
+
+  body .p-accordion .p-accordion-header .p-accordion-header-link {
+    padding: 0.4rem 0.5rem !important;
+  }
+
+  body .skill-version-panel {
+    padding: 0.3rem 0.5rem;
+    margin-bottom: 0.25rem;
+  }
+
+  body .p-datatable .p-datatable-tbody > tr > td,
+  body .p-datatable .p-datatable-thead > tr > th {
+    padding: 0.25rem 0.4rem;
+  }
+
+  body .equipmentPreview,
+  body .equipmentTable {
+    width: fit-content !important;
+    max-width: 100%;
+    height: auto !important;
+  }
+
+  body .equipmentTable .text_ellips {
+    width: auto !important;
+    max-width: 18rem;
+    height: auto !important;
+    white-space: normal;
+    padding: 0.2rem 0.4rem;
+  }
+
+  body {
+    background: #ffffff !important;
+  }
+
+  body * {
+    background-image: none !important;
+    background-color: transparent !important;
+    color: #374151 !important;
+    border-color: #d1d5db !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  img,
+  picture,
+  video,
+  canvas,
+  svg:not(.p-icon),
+  input[type='image'],
+  object[type^='image/'],
+  embed,
+  iframe {
+    display: none !important;
+  }
+
+  .layout-topbar,
+  .layout-sidebar,
+  .layout-config-button,
+  .p-dialog,
+  .p-sidebar,
+  .p-dropdown-panel,
+  .p-multiselect-panel,
+  .p-cascadeselect-panel,
+  .p-autocomplete-panel,
+  .p-overlaypanel,
+  .p-tooltip,
+  .p-toast-message,
+  .p-menu,
+  .p-contextmenu {
+    background-color: #ffffff !important;
+  }
+
+  .p-dialog-mask,
+  .p-sidebar-mask {
+    background-color: rgba(0, 0, 0, 0.15) !important;
+  }
+
+  .app-instant-tooltip,
+  .p-tooltip .p-tooltip-text {
+    background-color: #ffffff !important;
+    color: #374151 !important;
+    border: 1px solid #d1d5db !important;
+    opacity: 1 !important;
+  }
+
+  .p-tooltip .p-tooltip-arrow {
+    border-color: transparent !important;
+  }
+
+  .p-tooltip.p-tooltip-top .p-tooltip-arrow { border-top-color: #d1d5db !important; }
+  .p-tooltip.p-tooltip-bottom .p-tooltip-arrow { border-bottom-color: #d1d5db !important; }
+  .p-tooltip.p-tooltip-left .p-tooltip-arrow { border-left-color: #d1d5db !important; }
+  .p-tooltip.p-tooltip-right .p-tooltip-arrow { border-right-color: #d1d5db !important; }
+
+  .p-button,
+  .skill-level,
+  .detached-launch-button,
+  .p-inputgroup-addon,
+  .p-datatable th {
+    background-color: #f8fafc !important;
+  }
+
+  .p-highlight,
+  .selected,
+  .p-button:hover,
+  .skill-name:hover,
+  .skill-level:hover,
+  .p-dropdown-item:hover,
+  .p-listbox-item:hover {
+    background-color: #e5e7eb !important;
+  }
+
+  .p-inputswitch .p-inputswitch-slider {
+    background-color: #d1d5db !important;
+  }
+
+  .p-inputswitch.p-inputswitch-checked .p-inputswitch-slider,
+  .p-checkbox .p-checkbox-box.p-highlight,
+  .p-radiobutton .p-radiobutton-box .p-radiobutton-icon {
+    background-color: #64748b !important;
+  }
+
+  .p-checkbox .p-checkbox-box.p-highlight .p-checkbox-icon {
+    color: #ffffff !important;
+  }
+
+  .p-inputswitch .p-inputswitch-slider::before {
+    background-color: #ffffff !important;
+  }
+
+  // Component-level !important highlights outrank the general plain styling.
+  body .color_primary,
+  body .color_highlight,
+  body .p-accordion .p-accordion-tab .p-highlight > a,
+  body .p-accordion .p-accordion-tab .p-accordion-header > a:hover {
+    background: #e5e7eb !important;
+    color: #374151 !important;
+  }
+
+  body .color_primary *,
+  body .color_highlight * {
+    color: #374151 !important;
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #64748b !important;
+    outline-offset: 1px;
+  }
+}
