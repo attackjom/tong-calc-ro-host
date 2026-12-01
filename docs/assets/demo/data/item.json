@@ -303043,5 +303043,90 @@
         "15"
       ]
     }
+  },
+  "1270045": {
+    "id": 1270045,
+    "aegisName": "S_SOA_MS_Armor",
+    "flavorText": null,
+    "name": "Exorcism of Malicious Soul Shadow Armor",
+    "unidName": null,
+    "resName": "SV_Armor_Shadow",
+    "unidResName": null,
+    "description": "เกราะที่สามารถสวมทับเกราะชิ้นอื่นเพื่อรับพลังป้องกันเพิ่มได้ สามารถใช้งานเดี่ยว ๆ ได้ แต่ผลลัพธ์จะน้อย\nเพิ่ม Damage สกิล Exorcism of Malicious Soul 5%\nทุก ๆ การอัพเกรด 2 ขั้น MATK + 10\nทุก ๆ การอัพเกรด 3 ขั้น เพิ่ม Damage สกิล Exorcism of Malicious Soul ขึ้นอีก 1%\n \nเมื่อสวมใส่ร่วมกับ Exorcism of Malicious Soul Shadow Shoes, MATK + 2%, S.MATK + 2, \nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 15 ขึ้นไป, เพิ่ม Damage ทางเวทมนตร์ต่อศัตรูทุกขนาด 7%,\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 18 ขึ้นไป, เพิกเฉยต่อพลังป้องกันทางเวทมนตร์ต่อศัตรูทุกเผ่า 50% (ยกเว้น Player)\n \nเมื่อสวมใส่ร่วมกับ Exorcism of Malicious Soul Shadow Shoes, Master Shadow Shield, เพิ่ม Damage ทางเวทมนตร์ต่อศัตรูทุกธาตุ 3%, S.MATK + 2, \nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 27 ขึ้นไป, เพิกเฉยต่อพลังต้านทานทางเวทมนตร์ของศัตรูทุกเผ่า 10% (ยกเว้น Player)\n \n^ffffff<NAVI>^4D4DFF[Shadow Spellbook]^000000<INFO>itemmall,41,63,0,100,0,0</INFO></NAVI>^000000 \nสามารถมอบ Random Option ด้วย Shadow Essence 2 ea ได้\nประเภท : ^777777Shadow Equipment^000000\nตำแหน่ง : ^777777Armor^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777Soul Ascetic^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 526,
+    "itemLevel": null,
+    "attack": 0,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "SoulAscetic"
+    ],
+    "script": {
+      "Exorcism of Malicious Soul": [
+        "5",
+        "3---1"
+      ],
+      "matk": [
+        "2---10"
+      ],
+      "matkPercent": [
+        "EQUIP[Exorcism of Malicious Soul Shadow Shoes]===2"
+      ],
+      "sMatk": [
+        "EQUIP[Exorcism of Malicious Soul Shadow Shoes]===2",
+        "EQUIP[Exorcism of Malicious Soul Shadow Shoes&&Master Shadow Shield]===2"
+      ],
+      "m_size_all": [
+        "EQUIP[Exorcism of Malicious Soul Shadow Shoes]REFINE[shadowArmor,shadowBoot==15]===7"
+      ],
+      "m_pene_race_all": [
+        "EQUIP[Exorcism of Malicious Soul Shadow Shoes]REFINE[shadowArmor,shadowBoot==18]===50"
+      ],
+      "m_element_all": [
+        "EQUIP[Exorcism of Malicious Soul Shadow Shoes&&Master Shadow Shield]===3"
+      ],
+      "pene_mres": [
+        "EQUIP[Exorcism of Malicious Soul Shadow Shoes&&Master Shadow Shield]REFINE[shadowArmor,shadowBoot,shadowShield==27]===10"
+      ]
+    }
+  },
+  "1270046": {
+    "id": 1270046,
+    "aegisName": "S_SOA_MS_Shoes",
+    "flavorText": null,
+    "name": "Exorcism of Malicious Soul Shadow Shoes",
+    "unidName": null,
+    "resName": "SV_Shoes_Shadow",
+    "unidResName": null,
+    "description": "รองเท้าที่สามารถสวมทับกับรองเท้าคู่อื่นได้ สามารถใช้งานเดี่ยว ๆ ได้ แต่ผลลัพธ์จะน้อย\nเพิ่ม Damage สกิล Exorcism of Malicious Soul 5%\nทุก ๆ การอัพเกรด 2 ขั้น MATK + 10\nทุก ๆ การอัพเกรด 3 ขั้น เพิ่ม Damage สกิล Exorcism of Malicious Soul ขึ้นอีก 1%\n \n^ffffff<NAVI>^4D4DFF[Shadow Spellbook]^000000<INFO>itemmall,41,63,0,100,0,0</INFO></NAVI>^000000 \nสามารถมอบ Random Option ด้วย Shadow Essence 2 ea ได้\nประเภท : ^777777Shadow Equipment^000000\nตำแหน่ง : ^777777Shoes^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777Soul Ascetic^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 528,
+    "itemLevel": null,
+    "attack": 0,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "SoulAscetic"
+    ],
+    "script": {
+      "Exorcism of Malicious Soul": [
+        "5",
+        "3---1"
+      ],
+      "matk": [
+        "2---10"
+      ]
+    }
   }
 }
