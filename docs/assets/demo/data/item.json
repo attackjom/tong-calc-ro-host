@@ -303128,5 +303128,182 @@
         "2---10"
       ]
     }
+  },
+  "480830": {
+    "id": 480830,
+    "aegisName": "Cursed_NJ_Blade",
+    "flavorText": null,
+    "name": "Evil Soul Twin Blades [1]",
+    "unidName": null,
+    "resName": "C_Evil_Double_Edged",
+    "unidResName": null,
+    "description": "ทุก ๆ การอัพเกรด 2 ขั้น, ATK + 15, POW + 2, CRI + 2\nทุก ๆ การอัพเกรด 3 ขั้น, เพิ่ม Damage ทางกายภาพระยะใกล้/ไกล 5%\nทุก ๆ การอัพเกรด 4 ขั้น, เพิ่ม Damage สกิล Kunai Splash, Swirling Petal 35%\nเมื่ออัพเกรดถึงขั้น 7, ASPD + 15%\nเมื่ออัพเกรดถึงขั้น 9, เพิ่ม Damage สกิล Huuma Shuriken - Grasp, Huuma Shuriken - Construct, Shadow Dance, Shadow Flash 20%\nเมื่ออัพเกรดถึงขั้น 11, เพิ่ม HIT Damage ทางกายภาพ 12%, Critical Damage 25%\nเมื่ออัพเกรดถึงขั้น 13, เพิ่ม Damage ทางกายภาพต่อศัตรูทุกเผ่า 12%\n\n[Option เพิ่มเติมตาม Grade]\n[Grade D] เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อศัตรูทุกธาตุ 12%\n[Grade C] เมื่อเรียนรู้ Shadow Hunting และ Shadow Dance ถึง Lv.10, ลด Cooldown สกิล Mirage 2 วินาที, ลด Cooldown สกิล Shadow Flash 0.2 วินาที\nเมื่อใช้สกิล Kunai - Nightmare ลด Cooldown สกิล Huuma Shuriken - Construct 0.2 วินาที เป็นเวลา 30 วินาที, เมื่อใช้สกิล Huuma Shuriken - Grasp จะเกิด Huuma Shuriken - Construct เพิ่มเติมด้วยเลเวลสูงสุดที่เรียนรู้ (มีผลเมื่อเรียนรู้สกิล Huuma Shuriken - Construct ตั้งแต่ Lv.1 ขึ้นไป)\n[Grade B] เพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 12%\n[Grade A] เมื่ออัพเกรดถึงขั้น 14, ยกเลิกบทลงโทษขนาดของอาวุธ\nประเภท : ^777777Garment^000000  พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777710^000000\nเลเวล Armor : ^7777772^000000\nเลเวลที่ต้องการ : ^777777150^000000\nอาชีพที่ใส่ได้ : ^777777Ninja Classes^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 515,
+    "itemLevel": 2,
+    "attack": 0,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 150,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": true,
+    "usableClass": [
+      "Kagerou",
+      "Oboro"
+    ],
+    "script": {
+      "atk": [
+        "2---15"
+      ],
+      "pow": [
+        "2---2"
+      ],
+      "cri": [
+        "2---2"
+      ],
+      "melee": [
+        "3---5"
+      ],
+      "range": [
+        "3---5"
+      ],
+      "Kunai Splash": [
+        "4---35"
+      ],
+      "Swirling Petal": [
+        "4---35"
+      ],
+      "aspdPercent": [
+        "7===15"
+      ],
+      "Huuma Shuriken - Grasp": [
+        "9===20"
+      ],
+      "Huuma Shuriken - Construct": [
+        "9===20"
+      ],
+      "Shadow Dance": [
+        "9===20"
+      ],
+      "Shadow Flash": [
+        "9===20"
+      ],
+      "hitDmg": [
+        "11===12"
+      ],
+      "criDmg": [
+        "11===25"
+      ],
+      "p_race_all": [
+        "13===12"
+      ],
+      "p_element_all": [
+        "GRADE[me==D]===12"
+      ],
+      "m_element_all": [
+        "GRADE[me==D]===12"
+      ],
+      "cd__Mirage": [
+        "GRADE[me==C]LEARN_SKILL2[Shadow Hunting==10]LEARN_SKILL[Shadow Dance==10]===2"
+      ],
+      "cd__Shadow Flash": [
+        "GRADE[me==C]LEARN_SKILL2[Shadow Hunting==10]LEARN_SKILL[Shadow Dance==10]===0.2"
+      ],
+      "chance__cd__Huuma Shuriken - Construct": [
+        "GRADE[me==C]===0.2"
+      ],
+      "p_size_all": [
+        "GRADE[me==B]===12"
+      ],
+      "ignore_size_penalty": [
+        "GRADE[me==A]REFINE[14]===1"
+      ]
+    }
+  },
+  "480894": {
+    "id": 480894,
+    "aegisName": "Blackmist_Cape_TW",
+    "flavorText": null,
+    "name": "Black Smoke Cloak [1]",
+    "unidName": null,
+    "resName": "Gaebolg_Manteau",
+    "unidResName": null,
+    "description": "ทุก ๆ การอัพเกรด 2 ขั้น, ATK + 15, CON + 2, CRI + 2\nทุก ๆ การอัพเกรด 3 ขั้น, เพิ่ม Damage ทางกายภาพระยะไกล 8%\nทุก ๆ การอัพเกรด 4 ขั้น, Global Cooldown - 3%\nเมื่ออัพเกรดถึงขั้น 7, ASPD + 15%\nเมื่ออัพเกรดถึงขั้น 9, ATK + 70, เพิ่ม Damage สกิล Only One Bullet, Spiral Shooting, Magazine for One 20%\nเมื่ออัพเกรดถึงขั้น 11, เพิ่ม HIT Damage ทางกายภาพ 12%, Critical Damage + 25%\nเมื่ออัพเกรดถึงขั้น 13, เพิ่ม Damage ทางกายภาพต่อศัตรูทุกเผ่า 12%\n\n[Option เพิ่มเติมตาม Grade]\n[Grade D] เพิ่ม Damage ทางกายภาพต่อศัตรูทุกธาตุ 12%\n[Grade C] เพิกเฉยต่อพลังต้านทานทางกายภาพของศัตรูทุกเผ่า 10%\n[Grade B] เพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 12%\n[Grade A] เมื่อใช้สกิล Hidden Card, DEX + 100, ลด Cooldown สกิล Megazine for One, Spiral Shooting 0.15 วินาที, ลด Cooldown สกิล Only One Bullet 0.1 วินาที เป็นเวลา 300 วินาที\n\nประเภท : ^777777Garment^000000  พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777710^000000\nเลเวล Armor : ^7777772^000000\nเลเวลที่ต้องการ : ^777777150^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 515,
+    "itemLevel": 2,
+    "attack": 0,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 150,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": true,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atk": [
+        "2---15",
+        "9===70"
+      ],
+      "con": [
+        "2---2"
+      ],
+      "cri": [
+        "2---2"
+      ],
+      "range": [
+        "3---8"
+      ],
+      "acd": [
+        "4---3"
+      ],
+      "aspdPercent": [
+        "7===15"
+      ],
+      "Only One Bullet": [
+        "9===20"
+      ],
+      "Spiral Shooting": [
+        "9===20"
+      ],
+      "Magazine for One": [
+        "9===20"
+      ],
+      "hitDmg": [
+        "11===12"
+      ],
+      "criDmg": [
+        "11===25"
+      ],
+      "p_race_all": [
+        "13===12"
+      ],
+      "p_element_all": [
+        "GRADE[me==D]===12"
+      ],
+      "pene_res": [
+        "GRADE[me==C]===10"
+      ],
+      "p_size_all": [
+        "GRADE[me==B]===12"
+      ],
+      "chance__dex": [
+        "GRADE[me==A]===100"
+      ],
+      "chance__cd__Magazine for One": [
+        "GRADE[me==A]===0.15"
+      ],
+      "chance__cd__Spiral Shooting": [
+        "GRADE[me==A]===0.15"
+      ],
+      "chance__cd__Only One Bullet": [
+        "GRADE[me==A]===0.1"
+      ]
+    }
   }
 }
