@@ -303305,5 +303305,614 @@
         "GRADE[me==A]===0.1"
       ]
     }
+  },
+  "26222": {
+    "id": 26222,
+    "aegisName": "Ritmica",
+    "flavorText": null,
+    "name": "Ritmica [2]",
+    "unidName": null,
+    "resName": "Ritmica",
+    "unidResName": null,
+    "description": "A whip made for combat training.\nATK + 5%. Increases Fuga de Fleche damage by 15%.\nEvery 2 refine levels, ATK + 10.\nAt refine +7, increases hit physical damage by 10%.\nAt refine +9, increases Fuga de Fleche damage by an additional 25%.\nAt refine +11, reduces variable cast time by 10% and increases ranged physical damage by 25%.\nAt refine +12, increases hit physical damage by an additional 15% and Rose Blossom damage by 25%.\n\nWhen equipped with Blue Flame Magical Armor, increases ranged physical damage and hit physical damage by 15%. If the weapon is refined to +12 or higher, increases Rose Blossom damage by 10% and Fuga de Fleche damage by 15%.\n\nWhen equipped with Flame Flower Magical Armor, increases ranged physical damage and hit physical damage by 20%. Every 2 weapon refine levels, ATK + 1%, ATK + 12, and Fuga de Fleche damage + 4%. If the armor is refined to +12 or higher, increases Rose Blossom damage by 25% and reduces Fuga de Fleche cooldown by 0.25 seconds.\n\n^CC3D3D[Bonus by Grade]^000000\n[Grade D] P.ATK + 3, CON + 3.\n[Grade C] Increases ranged physical damage by 15%.\n[Grade B] Increases Fuga de Fleche damage by 15%.\n[Grade A] Reduces Rose Blossom cooldown by 0.15 seconds.\nClass: ^777777Whip^000000 ATK: ^777777210^000000\nWeight: ^777777180^000000\nWeapon Level: ^7777775^000000\nRequired Level: ^777777235^000000\nJobs: ^777777Trouvere^000000",
+    "slots": 2,
+    "itemTypeId": 1,
+    "itemSubTypeId": 270,
+    "itemLevel": 5,
+    "attack": 210,
+    "defense": 0,
+    "weight": 180,
+    "requiredLevel": 235,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": true,
+    "usableClass": [
+      "Wanderer"
+    ],
+    "script": {
+      "atkPercent": [
+        "5",
+        "EQUIP[Flame Flower Magical Armor]REFINE[weapon==2]---1"
+      ],
+      "atk": [
+        "2---10",
+        "EQUIP[Flame Flower Magical Armor]REFINE[weapon==2]---12"
+      ],
+      "Fuga de Fleche": [
+        "15",
+        "9===25",
+        "EQUIP[Blue Flame Magical Armor]REFINE[weapon==12]===15",
+        "EQUIP[Flame Flower Magical Armor]REFINE[weapon==2]---4",
+        "GRADE[me==B]===15"
+      ],
+      "hitDmg": [
+        "7===10",
+        "12===15",
+        "EQUIP[Blue Flame Magical Armor]===15",
+        "EQUIP[Flame Flower Magical Armor]===20"
+      ],
+      "vct": [
+        "11===10"
+      ],
+      "range": [
+        "11===25",
+        "EQUIP[Blue Flame Magical Armor]===15",
+        "EQUIP[Flame Flower Magical Armor]===20",
+        "GRADE[me==C]===15"
+      ],
+      "Rose Blossom": [
+        "12===25",
+        "EQUIP[Blue Flame Magical Armor]REFINE[weapon==12]===10",
+        "EQUIP[Flame Flower Magical Armor]REFINE[armor==12]===25"
+      ],
+      "cd__Fuga de Fleche": [
+        "EQUIP[Flame Flower Magical Armor]REFINE[armor==12]===0.25"
+      ],
+      "pAtk": [
+        "GRADE[me==D]===3"
+      ],
+      "con": [
+        "GRADE[me==D]===3"
+      ],
+      "cd__Rose Blossom": [
+        "GRADE[me==A]===0.15"
+      ]
+    }
+  },
+  "32118": {
+    "id": 32118,
+    "aegisName": "Harmonic_Harp",
+    "flavorText": null,
+    "name": "Harmonic Harp [2]",
+    "unidName": null,
+    "resName": "Harmonic_Harp",
+    "unidResName": null,
+    "description": "A harp made for combat training.\nATK + 5%. Increases Fuga de Fleche damage by 15%.\nEvery 2 refine levels, ATK + 10.\nAt refine +7, increases hit physical damage by 10%.\nAt refine +9, increases Fuga de Fleche damage by an additional 25%.\nAt refine +11, reduces variable cast time by 10% and increases ranged physical damage by 25%.\nAt refine +12, increases hit physical damage by an additional 15% and Rose Blossom damage by 25%.\n\nWhen equipped with Blue Flame Magical Armor, increases ranged physical damage and hit physical damage by 15%. If the weapon is refined to +12 or higher, increases Rose Blossom damage by 10% and Fuga de Fleche damage by 15%.\n\nWhen equipped with Flame Flower Magical Armor, increases ranged physical damage and hit physical damage by 20%. Every 2 weapon refine levels, ATK + 1%, ATK + 12, and Fuga de Fleche damage + 4%. If the armor is refined to +12 or higher, increases Rose Blossom damage by 25% and reduces Fuga de Fleche cooldown by 0.25 seconds.\n\n^CC3D3D[Bonus by Grade]^000000\n[Grade D] P.ATK + 3, CON + 3.\n[Grade C] Increases ranged physical damage by 15%.\n[Grade B] Increases Fuga de Fleche damage by 15%.\n[Grade A] Reduces Rose Blossom cooldown by 0.15 seconds.\nClass: ^777777Musical Instrument^000000 ATK: ^777777210^000000\nWeight: ^777777200^000000\nWeapon Level: ^7777775^000000\nRequired Level: ^777777235^000000\nJobs: ^777777Troubadour^000000",
+    "slots": 2,
+    "itemTypeId": 1,
+    "itemSubTypeId": 269,
+    "itemLevel": 5,
+    "attack": 210,
+    "defense": 0,
+    "weight": 200,
+    "requiredLevel": 235,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": true,
+    "usableClass": [
+      "Minstrel"
+    ],
+    "script": {
+      "atkPercent": [
+        "5",
+        "EQUIP[Flame Flower Magical Armor]REFINE[weapon==2]---1"
+      ],
+      "atk": [
+        "2---10",
+        "EQUIP[Flame Flower Magical Armor]REFINE[weapon==2]---12"
+      ],
+      "Fuga de Fleche": [
+        "15",
+        "9===25",
+        "EQUIP[Blue Flame Magical Armor]REFINE[weapon==12]===15",
+        "EQUIP[Flame Flower Magical Armor]REFINE[weapon==2]---4",
+        "GRADE[me==B]===15"
+      ],
+      "hitDmg": [
+        "7===10",
+        "12===15",
+        "EQUIP[Blue Flame Magical Armor]===15",
+        "EQUIP[Flame Flower Magical Armor]===20"
+      ],
+      "vct": [
+        "11===10"
+      ],
+      "range": [
+        "11===25",
+        "EQUIP[Blue Flame Magical Armor]===15",
+        "EQUIP[Flame Flower Magical Armor]===20",
+        "GRADE[me==C]===15"
+      ],
+      "Rose Blossom": [
+        "12===25",
+        "EQUIP[Blue Flame Magical Armor]REFINE[weapon==12]===10",
+        "EQUIP[Flame Flower Magical Armor]REFINE[armor==12]===25"
+      ],
+      "cd__Fuga de Fleche": [
+        "EQUIP[Flame Flower Magical Armor]REFINE[armor==12]===0.25"
+      ],
+      "pAtk": [
+        "GRADE[me==D]===3"
+      ],
+      "con": [
+        "GRADE[me==D]===3"
+      ],
+      "cd__Rose Blossom": [
+        "GRADE[me==A]===0.15"
+      ]
+    }
+  },
+  "300996": {
+    "id": 300996,
+    "aegisName": null,
+    "flavorText": null,
+    "name": "Combat Manual Card",
+    "unidName": null,
+    "resName": "이름없는카드",
+    "unidResName": null,
+    "description": "Increases physical damage against monsters of all races by 7% (excluding players).\n\nWhen equipped with Combat Training Gloves, increases hit physical damage by 7% and physical damage against enemies of all sizes and properties by 7%.\n\nClass: ^777777Card^000000\nCompound on: ^777777Accessory (Left)^000000\nWeight: ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": 0,
+    "defense": 0,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 128,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "p_race_all": [
+        "7"
+      ],
+      "hitDmg": [
+        "EQUIP[Combat Training Gloves]===7"
+      ],
+      "p_size_all": [
+        "EQUIP[Combat Training Gloves]===7"
+      ],
+      "p_element_all": [
+        "EQUIP[Combat Training Gloves]===7"
+      ]
+    }
+  },
+  "491103": {
+    "id": 491103,
+    "aegisName": "Combat_T_Gloves",
+    "flavorText": null,
+    "name": "Combat Training Gloves [1]",
+    "unidName": null,
+    "resName": "Combat_T_Gloves",
+    "unidResName": null,
+    "description": "Gloves made for training based on a combat manual.\n\nATK + 10%. Increases ranged physical damage by 12%.\nAt Base Level 240 or higher, reduces variable cast time by 7% and after-cast delay by 4%.\nClass: ^777777Accessory (Left)^000000 DEF: ^7777770^000000\nWeight: ^77777710^000000\nArmor Level: ^7777772^000000\nRequired Level: ^777777225^000000\nJobs: ^777777All Jobs^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 511,
+    "itemLevel": 2,
+    "attack": 0,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 225,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atkPercent": [
+        "10"
+      ],
+      "range": [
+        "12"
+      ],
+      "vct": [
+        "LEVEL[240]===7"
+      ],
+      "acd": [
+        "LEVEL[240]===4"
+      ]
+    }
+  },
+  "540150": {
+    "id": 540150,
+    "aegisName": "Old_B_Manual",
+    "flavorText": null,
+    "name": "Old Battle Manual [2]",
+    "unidName": null,
+    "resName": "Old_B_Manual",
+    "unidResName": null,
+    "description": "A book made for combat training.\n\nATK + 5%. Increases Star Light Kick damage by 15%.\nEvery 2 refine levels, ATK + 10.\nAt refine +7, increases hit physical damage by 10%.\nAt refine +9, increases Star Light Kick damage by an additional 15%.\nAt refine +11, increases melee physical damage by 25%.\nAt refine +12, increases hit physical damage and Star Light Kick damage by an additional 15%.\n\nWhen equipped with Blue Flame Magical Armor, increases melee physical damage and hit physical damage by 15%. If the weapon is refined to +12 or higher, increases Star Light Kick damage by 15%.\n\nWhen equipped with Flame Flower Magical Armor, increases melee physical damage and hit physical damage by 20%. Every 2 weapon refine levels, ATK + 1% and ATK + 12. If the armor is refined to +12 or higher, increases Star Light Kick damage by 20% and reduces Star Light Kick cooldown by 0.25 seconds.\n\n^CC3D3D[Bonus by Grade]^000000\n[Grade D] P.ATK + 3, CON + 3.\n[Grade C] Increases melee physical damage by 15%.\n[Grade B] Increases Star Light Kick damage by 15%.\n[Grade A] Perfect Hit + 10%.\nClass: ^777777Book^000000 ATK: ^777777225^000000\nWeight: ^777777180^000000\nWeapon Level: ^7777775^000000\nRequired Level: ^777777235^000000\nJobs: ^777777Sky Emperor^000000",
+    "slots": 2,
+    "itemTypeId": 1,
+    "itemSubTypeId": 271,
+    "itemLevel": 5,
+    "attack": 225,
+    "defense": 0,
+    "weight": 180,
+    "requiredLevel": 235,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": true,
+    "usableClass": [
+      "StarGladiator"
+    ],
+    "script": {
+      "atkPercent": [
+        "5",
+        "EQUIP[Flame Flower Magical Armor]REFINE[weapon==2]---1"
+      ],
+      "atk": [
+        "2---10",
+        "EQUIP[Flame Flower Magical Armor]REFINE[weapon==2]---12"
+      ],
+      "Star Light Kick": [
+        "15",
+        "9===15",
+        "12===15",
+        "EQUIP[Blue Flame Magical Armor]REFINE[weapon==12]===15",
+        "EQUIP[Flame Flower Magical Armor]REFINE[armor==12]===20",
+        "GRADE[me==B]===15"
+      ],
+      "hitDmg": [
+        "7===10",
+        "12===15",
+        "EQUIP[Blue Flame Magical Armor]===15",
+        "EQUIP[Flame Flower Magical Armor]===20"
+      ],
+      "melee": [
+        "11===25",
+        "EQUIP[Blue Flame Magical Armor]===15",
+        "EQUIP[Flame Flower Magical Armor]===20",
+        "GRADE[me==C]===15"
+      ],
+      "cd__Star Light Kick": [
+        "EQUIP[Flame Flower Magical Armor]REFINE[armor==12]===0.25"
+      ],
+      "pAtk": [
+        "GRADE[me==D]===3"
+      ],
+      "con": [
+        "GRADE[me==D]===3"
+      ],
+      "perfectHit": [
+        "GRADE[me==A]===10"
+      ]
+    }
+  },
+  "550240": {
+    "id": 550240,
+    "aegisName": "Fresh_Foxtail",
+    "flavorText": null,
+    "name": "Fresh Foxtail [2]",
+    "unidName": null,
+    "resName": "Fresh_Foxtail",
+    "unidResName": null,
+    "description": "A foxtail made for combat training.\n\nIndestructible. Increases Chulho Sonic Claw damage by 25%.\nEvery 3 refine levels, ATK + 10 and CRI + 2.\nAt refine +7, increases ranged physical damage and critical damage by 12%.\nAt refine +9, CRI + 12 and Chulho Battering damage + 15%.\nAt refine +11, increases ranged physical damage by an additional 10% and Chulho Battering damage by an additional 20%.\nAt refine +12, increases Chulho Sonic Claw and Chulho Battering damage by an additional 15%.\n\nWhen equipped with Glacier Armor, CRI + 5, Max HP + 7%, and critical damage + 15%.\n\nWhen equipped with Dim Glacier Armor, CRI + 7, Max HP + 12%, after-cast delay - 10%, and critical damage + 20%. Every 2 weapon refine levels, ATK + 1%, ATK + 10, and Chulho Battering damage + 5%.\n\nWhen equipped with Isgard Ring, CRI + 4, ranged physical damage + 12%, and Chulho Battering cooldown - 0.15 seconds.\n\n^CC3D3D[Bonus by Grade]^000000\n[Grade D] P.ATK + 7 and ranged physical damage + 10%.\n[Grade C] Chulho Battering damage + 10%.\n[Grade B] ATK + 5% and critical damage + 15%.\n[Grade A] CRI + 5, C.RATE + 5.\nClass: ^777777One-handed Staff^000000 ATK: ^777777370^000000\nWeight: ^777777170^000000\nWeapon Level: ^7777775^000000\nRequired Level: ^777777225^000000\nJobs: ^777777Spirit Handler^000000",
+    "slots": 2,
+    "itemTypeId": 1,
+    "itemSubTypeId": 265,
+    "itemLevel": 5,
+    "attack": 370,
+    "defense": 0,
+    "weight": 170,
+    "requiredLevel": 225,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": true,
+    "usableClass": [
+      "Doram"
+    ],
+    "script": {
+      "Chulho Sonic Claw": [
+        "25",
+        "12===15"
+      ],
+      "atk": [
+        "3---10",
+        "EQUIP[Dim Glacier Armor]REFINE[weapon==2]---10"
+      ],
+      "cri": [
+        "3---2",
+        "9===12",
+        "EQUIP[Glacier Armor]===5",
+        "EQUIP[Dim Glacier Armor]===7",
+        "EQUIP[Isgard Ring]===4",
+        "GRADE[me==A]===5"
+      ],
+      "range": [
+        "7===12",
+        "11===10",
+        "EQUIP[Isgard Ring]===12",
+        "GRADE[me==D]===10"
+      ],
+      "criDmg": [
+        "7===12",
+        "EQUIP[Glacier Armor]===15",
+        "EQUIP[Dim Glacier Armor]===20",
+        "GRADE[me==B]===15"
+      ],
+      "Chulho Battering": [
+        "9===15",
+        "11===20",
+        "12===15",
+        "EQUIP[Dim Glacier Armor]REFINE[weapon==2]---5",
+        "GRADE[me==C]===10"
+      ],
+      "hpPercent": [
+        "EQUIP[Glacier Armor]===7",
+        "EQUIP[Dim Glacier Armor]===12"
+      ],
+      "acd": [
+        "EQUIP[Dim Glacier Armor]===10"
+      ],
+      "atkPercent": [
+        "EQUIP[Dim Glacier Armor]REFINE[weapon==2]---1",
+        "GRADE[me==B]===5"
+      ],
+      "cd__Chulho Battering": [
+        "EQUIP[Isgard Ring]===0.15"
+      ],
+      "pAtk": [
+        "GRADE[me==D]===7"
+      ],
+      "cRate": [
+        "GRADE[me==A]===5"
+      ]
+    }
+  },
+  "590139": {
+    "id": 590139,
+    "aegisName": "Hyper_Wind_Sceptre",
+    "flavorText": null,
+    "name": "Hyper Wind Scepter [2]",
+    "unidName": null,
+    "resName": "Hyper_Wind_Sceptre",
+    "unidResName": null,
+    "description": "A mace made for combat training.\n\nIndestructible. ATK + 5%. Increases Wind Cutter Turbo damage by 20%.\nEvery 2 refine levels, ATK + 10.\nAt refine +7, increases hit physical damage by 10%.\nAt refine +9, increases Wind Cutter Turbo damage by an additional 25%.\nAt refine +11, reduces variable cast time by 10% and increases ranged physical damage by 15%.\nAt refine +12, increases hit physical damage by an additional 15% and Spiral Pierce Max damage by 25%.\n\nWhen equipped with Glacier Armor, reduces after-cast delay by 5% and increases hit physical damage by 10%.\n\nWhen equipped with Dim Glacier Armor, reduces after-cast delay by 10% and increases hit physical damage by 15%. Every 2 weapon refine levels, ATK + 1%, ATK + 10, and Wind Cutter Turbo damage + 5%. If the armor is refined to +12 or higher, increases ranged physical damage by 15% and Spiral Pierce Max damage by 25%.\n\nWhen equipped with Combat Training Gloves, Perfect Hit + 10% and Wind Cutter Turbo cooldown - 0.15 seconds.\n\n^CC3D3D[Bonus by Grade]^000000\n[Grade D] P.ATK + 3, CON + 3.\n[Grade C] Ranged physical damage + 15%.\n[Grade B] Wind Cutter Turbo damage + 10%.\n[Grade A] Variable cast time - 5% and Spiral Pierce Max damage + 15%.\nClass: ^777777Mace^000000 ATK: ^777777230^000000\nWeight: ^777777220^000000\nWeapon Level: ^7777775^000000\nRequired Level: ^777777225^000000\nJobs: ^777777Hyper Novice^000000",
+    "slots": 2,
+    "itemTypeId": 1,
+    "itemSubTypeId": 263,
+    "itemLevel": 5,
+    "attack": 230,
+    "defense": 0,
+    "weight": 220,
+    "requiredLevel": 225,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": true,
+    "usableClass": [
+      "SuperNovice"
+    ],
+    "script": {
+      "atkPercent": [
+        "5",
+        "EQUIP[Dim Glacier Armor]REFINE[weapon==2]---1"
+      ],
+      "atk": [
+        "2---10",
+        "EQUIP[Dim Glacier Armor]REFINE[weapon==2]---10"
+      ],
+      "Wind Cutter Turbo": [
+        "20",
+        "9===25",
+        "EQUIP[Dim Glacier Armor]REFINE[weapon==2]---5",
+        "GRADE[me==B]===10"
+      ],
+      "hitDmg": [
+        "7===10",
+        "12===15",
+        "EQUIP[Glacier Armor]===10",
+        "EQUIP[Dim Glacier Armor]===15"
+      ],
+      "vct": [
+        "11===10",
+        "GRADE[me==A]===5"
+      ],
+      "range": [
+        "11===15",
+        "EQUIP[Dim Glacier Armor]REFINE[armor==12]===15",
+        "GRADE[me==C]===15"
+      ],
+      "Spiral Pierce Max": [
+        "12===25",
+        "EQUIP[Dim Glacier Armor]REFINE[armor==12]===25",
+        "GRADE[me==A]===15"
+      ],
+      "acd": [
+        "EQUIP[Glacier Armor]===5",
+        "EQUIP[Dim Glacier Armor]===10"
+      ],
+      "perfectHit": [
+        "EQUIP[Combat Training Gloves]===10"
+      ],
+      "cd__Wind Cutter Turbo": [
+        "EQUIP[Combat Training Gloves]===0.15"
+      ],
+      "pAtk": [
+        "GRADE[me==D]===3"
+      ],
+      "con": [
+        "GRADE[me==D]===3"
+      ]
+    }
+  },
+  "640078": {
+    "id": 640078,
+    "aegisName": "Mystery_Striker",
+    "flavorText": null,
+    "name": "Mystery Striker [2]",
+    "unidName": null,
+    "resName": "Mystery_Striker",
+    "unidResName": null,
+    "description": "A two-handed staff made for combat training.\n\nMATK + 310. Indestructible.\nIncreases Mystery Illusion damage by 15%.\nEvery 3 refine levels, MATK + 20 and MATK + 1%.\nAt refine +7, increases Soul Vulcan Strike damage by 15% and Ghost and Shadow magic damage by 15%.\nAt refine +9, increases Soul Vulcan Strike damage by an additional 20%.\nAt refine +11, increases Ghost and Shadow magic damage by an additional 15% and Mystery Illusion damage by an additional 20%.\nAt refine +12, reduces variable cast time by 10% and after-cast delay by 5%.\n\nWhen equipped with Demon King's Castle Necklace, increases Soul Vulcan Strike damage by 15%. If the weapon is refined to +12 or higher, increases magic damage against enemies of all sizes by 10%.\n\nWhen equipped with Mystery Soul Ring, increases Soul Vulcan Strike and Mystery Illusion damage by 15%. If the weapon is refined to +12 or higher, increases magic damage against Boss monsters by 10%.\n\nWhen equipped with Engraved Soul Purifying Rune Robe, Max HP + 3500 and reduces physical and magic damage taken from enemies of all sizes by 20%. If the armor is refined to +12 or higher, reduces variable cast time by 10%, Max HP + 10%, and reduces Soul Vulcan Strike cooldown by 0.2 seconds.\n\n^CC3D3D[Bonus by Grade]^000000\n[Grade D] Mystery Illusion damage + 15%.\n[Grade C] Reduces physical and magic damage taken from enemies of all properties by 15%.\n[Grade B] Soul Vulcan Strike damage + 10%.\n[Grade A] Variable cast time - 5% and after-cast delay - 5%.\nClass: ^777777Two-handed Staff^000000 ATK: ^777777100^000000\nWeight: ^777777170^000000\nWeapon Level: ^7777775^000000\nRequired Level: ^777777235^000000\nJobs: ^777777Arch Mage^000000",
+    "slots": 2,
+    "itemTypeId": 1,
+    "itemSubTypeId": 266,
+    "itemLevel": 5,
+    "attack": 100,
+    "defense": 0,
+    "weight": 170,
+    "requiredLevel": 235,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": true,
+    "usableClass": [
+      "Warlock"
+    ],
+    "script": {
+      "matk": [
+        "310",
+        "3---20"
+      ],
+      "matkPercent": [
+        "3---1"
+      ],
+      "Mystery Illusion": [
+        "15",
+        "11===20",
+        "EQUIP[Mystery Soul Ring]===15",
+        "GRADE[me==D]===15"
+      ],
+      "Soul Vulcan Strike": [
+        "7===15",
+        "9===20",
+        "EQUIP[Demon King's Castle Necklace]===15",
+        "EQUIP[Mystery Soul Ring]===15",
+        "GRADE[me==B]===10"
+      ],
+      "m_my_element_ghost": [
+        "7===15",
+        "11===15"
+      ],
+      "m_my_element_dark": [
+        "7===15",
+        "11===15"
+      ],
+      "vct": [
+        "12===10",
+        "EQUIP[Engraved Soul Purifying Rune Robe]REFINE[armor==12]===10",
+        "GRADE[me==A]===5"
+      ],
+      "acd": [
+        "12===5",
+        "GRADE[me==A]===5"
+      ],
+      "m_size_all": [
+        "EQUIP[Demon King's Castle Necklace]REFINE[weapon==12]===10"
+      ],
+      "m_class_boss": [
+        "EQUIP[Mystery Soul Ring]REFINE[weapon==12]===10"
+      ],
+      "hp": [
+        "EQUIP[Engraved Soul Purifying Rune Robe]===3500"
+      ],
+      "hpPercent": [
+        "EQUIP[Engraved Soul Purifying Rune Robe]REFINE[armor==12]===10"
+      ],
+      "cd__Soul Vulcan Strike": [
+        "EQUIP[Engraved Soul Purifying Rune Robe]REFINE[armor==12]===0.2"
+      ]
+    }
+  },
+  "810056": {
+    "id": 810056,
+    "aegisName": "Nw_Rifle_02",
+    "flavorText": null,
+    "name": "NW-R-02 [2]",
+    "unidName": null,
+    "resName": "Nw_Rifle_02",
+    "unidResName": null,
+    "description": "A rifle made for combat training.\n\nIncreases Wild Shot damage by 20%.\nEvery 3 refine levels, ATK + 12 and CRI + 2.\nAt refine +7, reduces after-cast delay by 5% and increases critical damage by 12%.\nAt refine +9, CRI + 12 and Wild Shot damage + 15%.\nAt refine +11, increases critical damage and Wild Shot damage by an additional 15%.\nAt refine +12, increases attack speed (reduces attack delay by 15%) and increases critical damage by an additional 15%.\n\nWhen equipped with Glacier Armor, CRI + 7, Max HP + 5%, and critical damage + 15%.\n\nWhen equipped with Dim Glacier Armor, CRI + 10, Max HP + 10%, P.ATK + 10, and critical damage + 20%. Every 2 weapon refine levels, ATK + 1%, ATK + 10, and Wild Shot damage + 5%. If the armor is refined to +12 or higher, reduces after-cast delay by 10% and Wild Shot cooldown by 0.2 seconds.\n\nWhen equipped with Isgard Ring, CRI + 5 and C.RATE + 7. If the weapon is refined to +12 or higher, Max HP + 4500 and critical damage + 15%.\n\n^CC3D3D[Bonus by Grade]^000000\n[Grade D] C.RATE + 5 and ranged physical damage + 10%.\n[Grade C] After-cast delay - 5% and critical damage + 15%.\n[Grade B] Wild Shot damage + 10%.\n[Grade A] CRI + 7, P.ATK + 5.\nClass: ^777777Rifle^000000 ATK: ^777777275^000000\nWeight: ^777777240^000000\nWeapon Level: ^7777775^000000\nRequired Level: ^777777225^000000\nJobs: ^777777Night Watch^000000",
+    "slots": 2,
+    "itemTypeId": 1,
+    "itemSubTypeId": 274,
+    "itemLevel": 5,
+    "attack": 275,
+    "defense": 0,
+    "weight": 240,
+    "requiredLevel": 225,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": true,
+    "usableClass": [
+      "Rebellion"
+    ],
+    "script": {
+      "Wild Shot": [
+        "20",
+        "9===15",
+        "11===15",
+        "EQUIP[Dim Glacier Armor]REFINE[weapon==2]---5",
+        "GRADE[me==B]===10"
+      ],
+      "atk": [
+        "3---12",
+        "EQUIP[Dim Glacier Armor]REFINE[weapon==2]---10"
+      ],
+      "cri": [
+        "3---2",
+        "9===12",
+        "EQUIP[Glacier Armor]===7",
+        "EQUIP[Dim Glacier Armor]===10",
+        "EQUIP[Isgard Ring]===5",
+        "GRADE[me==A]===7"
+      ],
+      "acd": [
+        "7===5",
+        "EQUIP[Dim Glacier Armor]REFINE[armor==12]===10",
+        "GRADE[me==C]===5"
+      ],
+      "criDmg": [
+        "7===12",
+        "11===15",
+        "12===15",
+        "EQUIP[Glacier Armor]===15",
+        "EQUIP[Dim Glacier Armor]===20",
+        "EQUIP[Isgard Ring]REFINE[weapon==12]===15",
+        "GRADE[me==C]===15"
+      ],
+      "aspdPercent": [
+        "12===15"
+      ],
+      "hpPercent": [
+        "EQUIP[Glacier Armor]===5",
+        "EQUIP[Dim Glacier Armor]===10"
+      ],
+      "pAtk": [
+        "EQUIP[Dim Glacier Armor]===10",
+        "GRADE[me==A]===5"
+      ],
+      "atkPercent": [
+        "EQUIP[Dim Glacier Armor]REFINE[weapon==2]---1"
+      ],
+      "cd__Wild Shot": [
+        "EQUIP[Dim Glacier Armor]REFINE[armor==12]===0.2"
+      ],
+      "cRate": [
+        "EQUIP[Isgard Ring]===7",
+        "GRADE[me==D]===5"
+      ],
+      "hp": [
+        "EQUIP[Isgard Ring]REFINE[weapon==12]===4500"
+      ],
+      "range": [
+        "GRADE[me==D]===10"
+      ]
+    }
   }
 }
