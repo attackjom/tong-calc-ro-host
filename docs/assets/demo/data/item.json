@@ -307107,56 +307107,6 @@
       ]
     }
   },
-  "315936": {
-    "id": 315936,
-    "aegisName": null,
-    "flavorText": null,
-    "name": "Like Footprints",
-    "unidName": null,
-    "resName": "발자국이펙트",
-    "unidResName": null,
-    "description": "Like footprint visual effect.\n",
-    "slots": 0,
-    "itemTypeId": 11,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": 0,
-    "defense": 0,
-    "weight": 0,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 65535,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
-  },
-  "315937": {
-    "id": 315937,
-    "aegisName": null,
-    "flavorText": null,
-    "name": "Dislike Footprints",
-    "unidName": null,
-    "resName": "발자국이펙트",
-    "unidResName": null,
-    "description": "Dislike footprint visual effect.\n",
-    "slots": 0,
-    "itemTypeId": 11,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": 0,
-    "defense": 0,
-    "weight": 0,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 65535,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
-  },
   "401629": {
     "id": 401629,
     "aegisName": null,
