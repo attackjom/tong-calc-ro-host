@@ -1,10 +1,1214 @@
 {
+  "1260001": {
+    "id": 1260001,
+    "name": "[Ep17] Automatic Armor",
+    "name_k": "[Ep17] 오토매틱 아머",
+    "description": "2 pieces: DEF + 100, MDEF + 25. Max HP + 1% per 3 enhancement levels.",
+    "description_k": "2개: DEF + 100, MDEF + 25, 3강화 당, MHP + 1%.",
+    "description_th": "2 ชิ้น: DEF + 100, MDEF + 25, ทุก ๆ การอัพเกรด 3 ขั้น, MHP + 1%",
+    "script": {
+      "def": [
+        "SET[2]100"
+      ],
+      "mdef": [
+        "SET[2]25"
+      ],
+      "hpPercent": [
+        "SET[2]3---1"
+      ]
+    }
+  },
+  "1260002": {
+    "id": 1260002,
+    "name": "[Ep17] Secret Facility",
+    "name_k": "[Ep17] 비밀시설",
+    "description": "2 pieces: Physical and magical damage against Poison-property enemies + 2% per 3 enhancement levels.\n3 pieces: After-attack delay - 4%.",
+    "description_k": "2개: 3강화 당, 독속성 적에게 주는 물리/마법 데미지 2%  증가.\n3개: 공격속도 증가(공격 후딜레이 4%감소).",
+    "description_th": "2 ชิ้น: ทุก ๆ การอัพเกรด 3 ขั้น, เพิ่ม Damage ทางกายภาพ/เวทมนตร์ ต่อศัตรูธาตุ Poison 2%\n3 ชิ้น: ASPD + 4%",
+    "script": {
+      "p_element_poison": [
+        "SET[2]3---2"
+      ],
+      "m_element_poison": [
+        "SET[2]3---2"
+      ],
+      "aspdPercent": [
+        "SET[3]4"
+      ]
+    }
+  },
+  "1260003": {
+    "id": 1260003,
+    "name": "[Ep17] Mutant",
+    "name_k": "[Ep17] 변종",
+    "description": "2 pieces: Variable cast time - 1% per 5 enhancement levels.\n3 pieces: Neutral magic damage + 3%.",
+    "description_k": "2개: 5강화 당, 변동 캐스팅 1% 감소.\n3개: 무속성 마법 데미지 3% 증가.",
+    "description_th": "2 ชิ้น: ทุก ๆ การอัพเกรด 5 ขั้น, ลดระยะเวลาร่ายแบบแปรผัน 1%\n3 ชิ้น: เพิ่ม Damage ทางเวทมนตร์ธาตุ Neutral 3%",
+    "script": {
+      "vct": [
+        "SET[2]5---1"
+      ],
+      "m_my_element_neutral": [
+        "SET[3]3"
+      ]
+    }
+  },
+  "1260004": {
+    "id": 1260004,
+    "name": "[Ep17] Secret",
+    "name_k": "[Ep17] 비밀",
+    "description": "2 pieces: Critical damage + 3%, plus 2% per 5 enhancement levels.\n3 pieces: Critical damage + 8%.",
+    "description_k": "2개: 크리티컬 데미지 3% 증가, 5강화 당, 크리티컬 데미지 2% 추가 증가.\n3개: 크리티컬 데미지 8% 증가.",
+    "description_th": "2 ชิ้น: Critical Damage + 3%, ทุก ๆ การอัพเกรด 5 ขั้น, Critical Damage + 2% เพิ่มเติม\n3 ชิ้น: Critical Damage + 8%",
+    "script": {
+      "criDmg": [
+        "SET[2]3",
+        "SET[2]5---2",
+        "SET[3]8"
+      ]
+    }
+  },
+  "1260005": {
+    "id": 1260005,
+    "name": "[Ep17] Spell Addict",
+    "name_k": "[Ep17] 마력중독",
+    "description": "2 pieces: MATK + 15, plus 3 per 3 enhancement levels.\n3 pieces: Magic damage of all properties + 1%.\n4 pieces: Magic damage of all properties + 4%.",
+    "description_k": "2개: MATK + 15, 3강화 당, MATK + 3씩 추가 증가.\n3개: 모든 속성 마법 데미지 1% 증가.\n4개: 모든 속성 마법 데미지 4% 추가 증가.",
+    "description_th": "2 ชิ้น: MATK + 15, ทุก ๆ การอัพเกรด 3 ขั้น, MATK + 3 เพิ่มเติม\n3 ชิ้น: เพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 1%\n4 ชิ้น: เพิ่ม Damage ทางเวทมนตร์ทุกธาตุขึ้นอีก 4%",
+    "script": {
+      "matk": [
+        "SET[2]15",
+        "SET[2]3---3"
+      ],
+      "m_my_element_all": [
+        "SET[3]1",
+        "SET[4]4"
+      ]
+    }
+  },
+  "1260006": {
+    "id": 1260006,
+    "name": "[Ep17] Baths Administration",
+    "name_k": "[Ep17] 목욕탕 관리",
+    "description": "2 pieces: Physical and magical damage against Brute and Fish monsters + 1% per 5 enhancement levels.\n3 pieces: Physical and magical damage against Brute and Fish monsters + 2%.",
+    "description_k": "2개: 5강화 당, 동물형 몬스터에게 주는 물리/마법 데미지 1% 추가 증가, 5강화 당, 어패형 몬스터에게 주는 물리/마법 데미지 1% 추가 증가.\n3개: 동물형 몬스터에게 주는 물리/마법 데미지 2% 증가, 어패형 몬스터에게 주는 물리/마법 데미지 2% 증가.",
+    "description_th": "2 ชิ้น: ทุก ๆ การอัพเกรด 5 ขั้น, เพิ่ม Damage ทางกายภาพ/เวทมนตร์ ต่อมอนสเตอร์เผ่า Brute ขึ้นอีก 1%, ทุก ๆ การอัพเกรด 5 ขั้น, เพิ่ม Damage ทางกายภาพ/เวทมนตร์ ต่อมอนสเตอร์เผ่า Fish ขึ้นอีก 1%\n3 ชิ้น: เพิ่ม Damage ทางกายภาพ/เวทมนตร์ ต่อมอนสเตอร์เผ่า Brute 2%, เพิ่ม Damage ทางกายภาพ/เวทมนตร์ ต่อมอนสเตอร์เผ่า Fish 2%",
+    "script": {
+      "p_race_brute": [
+        "SET[2]5---1",
+        "SET[3]2"
+      ],
+      "m_race_brute": [
+        "SET[2]5---1",
+        "SET[3]2"
+      ],
+      "p_race_fish": [
+        "SET[2]5---1",
+        "SET[3]2"
+      ],
+      "m_race_fish": [
+        "SET[2]5---1",
+        "SET[3]2"
+      ]
+    }
+  },
+  "1260007": {
+    "id": 1260007,
+    "name": "[Ep17] Garden Administration",
+    "name_k": "[Ep17] 정원 관리",
+    "description": "2 pieces: Physical and magical damage against Plant and Insect monsters + 1% per 5 enhancement levels.\n4 pieces: Physical and magical damage against Plant monsters + 2% and Insect monsters + 3%.\n6 pieces: Physical and magical damage taken from enemies of all properties - 3%.",
+    "description_k": "2개: 5강화 당, 식물형 몬스터에게 주는 물리/마법 데미지 1% 추가 증가, 5강화 당, 곤충형 몬스터에게 주는 물리/마법 데미지 1% 추가 증가.\n4개: 식물형 몬스터에게 주는 물리/마법 데미지 2% 증가, 곤충형 몬스터에게 주는 물리/마법 데미지 3% 증가.\n6개: 모든 속성의 적으로부터 받는 물리/마법 데미지 3% 감소.",
+    "description_th": "2 ชิ้น: ทุก ๆ การอัพเกรด 5 ขั้น, เพิ่ม Damage ทางกายภาพ/เวทมนตร์ ต่อมอนสเตอร์เผ่า Plant ขึ้นอีก 1%, ทุก ๆ การอัพเกรด 5 ขั้น, เพิ่ม Damage ทางกายภาพ/เวทมนตร์ ต่อมอนสเตอร์เผ่า Insect ขึ้นอีก 1%\n4 ชิ้น: เพิ่ม Damage ทางกายภาพ/เวทมนตร์ ต่อมอนสเตอร์เผ่า Plant 2%, เพิ่ม Damage ทางกายภาพ/เวทมนตร์ ต่อมอนสเตอร์เผ่า Insect 3%\n6 ชิ้น: ลด Damage ทางกายภาพ/เวทมนตร์ ที่ได้รับจากศัตรูทุกธาตุ 3%",
+    "script": {
+      "p_race_plant": [
+        "SET[2]5---1",
+        "SET[4]2"
+      ],
+      "m_race_plant": [
+        "SET[2]5---1",
+        "SET[4]2"
+      ],
+      "p_race_insect": [
+        "SET[2]5---1",
+        "SET[4]3"
+      ],
+      "m_race_insect": [
+        "SET[2]5---1",
+        "SET[4]3"
+      ]
+    }
+  },
+  "1260008": {
+    "id": 1260008,
+    "name": "[Ep17] Greenhouse Administration",
+    "name_k": "[Ep17] 온실 관리",
+    "description": "2 pieces: Physical and magical damage against Formless and Demi-Human monsters + 1% per 5 enhancement levels.\n3 pieces: Physical and magical damage against Formless monsters + 2% and Demi-Human monsters + 3%.\n5 pieces: ATK and MATK + 7%.",
+    "description_k": "2개: 5강화 당, 무형 몬스터에게 주는 물리/마법 데미지 1% 추가 증가, 5강화 당, 인간형 몬스터에게 주는 물리/마법 데미지 1% 추가 증가.\n3개: 무형 몬스터에게 주는 물리/마법 데미지 2% 증가, 인간형 몬스터에게 주는 물리/마법 데미지 3% 증가.\n5개: ATK + 7%, MATK + 7%.",
+    "description_th": "2 ชิ้น: ทุก ๆ การอัพเกรด 5 ขั้น, เพิ่ม Damage ทางกายภาพ/เวทมนตร์ ต่อมอนสเตอร์เผ่า Formless ขึ้นอีก 1%, ทุก ๆ การอัพเกรด 5 ขั้น, เพิ่ม Damage ทางกายภาพ/เวทมนตร์ ต่อมอนสเตอร์เผ่า Demi-Human ขึ้นอีก 1%\n3 ชิ้น: เพิ่ม Damage ทางกายภาพ/เวทมนตร์ ต่อมอนสเตอร์เผ่า Formless 2%, เพิ่ม Damage ทางกายภาพ/เวทมนตร์ ต่อมอนสเตอร์เผ่า Demi-Human 3%\n5 ชิ้น: ATK + 7%, MATK + 7%.",
+    "script": {
+      "p_race_formless": [
+        "SET[2]5---1",
+        "SET[3]2"
+      ],
+      "m_race_formless": [
+        "SET[2]5---1",
+        "SET[3]2"
+      ],
+      "p_race_demihuman": [
+        "SET[2]5---1",
+        "SET[3]3"
+      ],
+      "m_race_demihuman": [
+        "SET[2]5---1",
+        "SET[3]3"
+      ],
+      "atkPercent": [
+        "SET[5]7"
+      ],
+      "matkPercent": [
+        "SET[5]7"
+      ]
+    }
+  },
+  "1260009": {
+    "id": 1260009,
+    "name": "[Ep17] Malfunction",
+    "name_k": "[Ep17] 고장난 이유",
+    "description": "2 pieces: Physical damage against Large enemies + 1% per 3 enhancement levels.\n3 pieces: Ranged physical damage + 2%.\n4 pieces: Ranged physical damage + 5%.",
+    "description_k": "2개: 3강화 당, 대형 적에게 주는 물리 데미지 1% 증가.\n3개: 원거리 물리 데미지 2% 추가.\n4개: 원거리 물리 데미지 5% 추가 증가.",
+    "description_th": "2 ชิ้น: ทุก ๆ การอัพเกรด 3 ขั้น, เพิ่ม Damage ทางกายภาพ ต่อศัตรูขนาดใหญ่ 1%\n3 ชิ้น: เพิ่ม Damage ทางกายภาพระยะไกล 2%\n4 ชิ้น: เพิ่ม Damage ทางกายภาพระยะไกลขึ้นอีก 5%",
+    "script": {
+      "p_size_l": [
+        "SET[2]3---1"
+      ],
+      "range": [
+        "SET[3]2",
+        "SET[4]5"
+      ]
+    }
+  },
+  "1260010": {
+    "id": 1260010,
+    "name": "[Ep17] Wing",
+    "name_k": "[Ep17] 날개",
+    "description": "2 pieces: ATK and MATK + 3 per 3 enhancement levels. Max HP and SP + 1% per 5 enhancement levels.\n4 pieces: Max HP and SP + 1%; ATK and MATK + 15.\n5 pieces: Max HP and SP + 3%; ATK and MATK + 45.",
+    "description_k": "2개: 3강화 당, ATK + 3, MATK + 3씩 증가, 5강화 당, MHP + 1%, MSP + 1%씩 증가.\n4개: MHP + 1%, MSP + 1% 추가증가, ATK + 15, MATK + 15 추가증가.\n5개: MHP + 3%, MSP + 3% 추가증가, ATK + 45, MATK + 45 추가증가.",
+    "description_th": "2 ชิ้น: ทุก ๆ การอัพเกรด 3 ขั้น, ATK + 3, MATK + 3, ทุก ๆ การอัพเกรด 5 ขั้น, MHP + 1%, MSP + 1%\n4 ชิ้น: MHP + 1%, MSP + 1% เพิ่มเติม, ATK + 15, MATK + 15 เพิ่มเติม\n5 ชิ้น: MHP + 3%, MSP + 3% เพิ่มเติม, ATK + 45, MATK + 45 เพิ่มเติม",
+    "script": {
+      "atk": [
+        "SET[2]3---3",
+        "SET[4]15",
+        "SET[5]45"
+      ],
+      "matk": [
+        "SET[2]3---3",
+        "SET[4]15",
+        "SET[5]45"
+      ],
+      "hpPercent": [
+        "SET[2]5---1",
+        "SET[4]1",
+        "SET[5]3"
+      ],
+      "spPercent": [
+        "SET[2]5---1",
+        "SET[4]1",
+        "SET[5]3"
+      ]
+    }
+  },
+  "1260011": {
+    "id": 1260011,
+    "name": "[Ep17] Toxic Symptom",
+    "name_k": "[Ep17] 중독증상",
+    "description": "2 pieces: Physical and magical damage against Dark-property enemies + 1% per 5 enhancement levels.\n4 pieces: Physical and magical damage against Dark-property enemies + 3%.\n5 pieces: At +15 enhancement, physical attacks have a 2% chance to absorb 2% of damage dealt as HP.",
+    "description_k": "2개: 5강화 당, 암속성 적에게 주는 물리/마법 데미지 1% 증가.\n4개: 암속성 적에게 주는 물리/마법 데미지 3% 추가 증가.\n5개: 15강화 시, 물리 공격 시, 2% 확률로 준 데미지의 2%를 HP로 흡수.",
+    "description_th": "2 ชิ้น: ทุก ๆ การอัพเกรด 5 ขั้น, เพิ่ม Damage ทางกายภาพ/เวทมนตร์ ต่อศัตรูธาตุ Shadow 1%\n4 ชิ้น: เพิ่ม Damage ทางกายภาพ/เวทมนตร์ ต่อศัตรูธาตุ Shadow ขึ้นอีก 3%\n5 ชิ้น: เมื่ออัพเกรดถึงขั้น 15, เมื่อโจมตีทางกายภาพ มีโอกาส 2% ที่จะนำ 2% ของ Damage ที่ทำมาเป็น HP",
+    "script": {
+      "p_element_dark": [
+        "SET[2]5---1",
+        "SET[4]3"
+      ],
+      "m_element_dark": [
+        "SET[2]5---1",
+        "SET[4]3"
+      ]
+    }
+  },
+  "1260012": {
+    "id": 1260012,
+    "name": "[Ep17] Strongest",
+    "name_k": "[Ep17] 최강",
+    "description": "2 pieces: Physical and magical damage against Demi-Human monsters + 1% per 3 enhancement levels.\n4 pieces: Physical and magical damage against Demi-Human monsters + 2%.\n6 pieces: At +15 enhancement, physical attacks have a 1% chance to absorb 1% of damage dealt as SP.",
+    "description_k": "2개: 3강화 당, 인간형 몬스터에게 주는 물리/마법 데미지 1% 증가.\n4개: 인간형 몬스터에게 주는 물리/마법 데미지 2% 추가 증가.\n6개: 15강화 시, 물리 공격 시, 1% 확률로 준 데미지의 1%를 SP로 흡수.",
+    "description_th": "2 ชิ้น: ทุก ๆ การอัพเกรด 3 ขั้น, เพิ่ม Damage ทางกายภาพ/เวทมนตร์ ต่อมอนสเตอร์เผ่า Demi-Human 1%\n4 ชิ้น: เพิ่ม Damage ทางกายภาพ/เวทมนตร์ ต่อมอนสเตอร์เผ่า Demi-Human ขึ้นอีก 2%\n6 ชิ้น: เมื่ออัพเกรดถึงขั้น 15, เมื่อโจมตีทางกายภาพ มีโอกาส 1% ที่จะนำ 1% ของ Damage ที่ทำมาเป็น SP",
+    "script": {
+      "p_race_demihuman": [
+        "SET[2]3---1",
+        "SET[4]2"
+      ],
+      "m_race_demihuman": [
+        "SET[2]3---1",
+        "SET[4]2"
+      ]
+    }
+  },
+  "1260014": {
+    "id": 1260014,
+    "name": "[Ep18] Gray Wolf",
+    "name_k": "[Ep18] 그레이 울프",
+    "description": "2 pieces: Physical and magical damage against Episode 18 monsters + 10%, plus 1% per 3 enhancement levels.",
+    "description_k": "2개: 에피소드18 몬스터에게 주는 물리/마법 데미지 10% 증가. 3강화 당, 에피소드18 몬스터에게 주는 물리/마법 데미지 1%씩 추가 증가.",
+    "script": {
+      "p_final": [
+        "SET[2]SPAWN[oz_dun01||oz_dun02]10",
+        "SET[2]SPAWN[oz_dun01||oz_dun02]3---1"
+      ],
+      "m_final": [
+        "SET[2]SPAWN[oz_dun01||oz_dun02]10",
+        "SET[2]SPAWN[oz_dun01||oz_dun02]3---1"
+      ]
+    }
+  },
+  "1260015": {
+    "id": 1260015,
+    "name": "[Ep18] False Warrior",
+    "name_k": "[Ep18] 거짓된 전사",
+    "description": "2 pieces: Melee physical damage + 1% per 5 enhancement levels.\n3 pieces: Melee physical damage + 3%.",
+    "description_k": "2개: 5강화 당, 근접 물리 데미지 1%씩 증가.\n3개: 근접 물리 데미지 3% 추가 증가.",
+    "script": {
+      "melee": [
+        "SET[2]5---1",
+        "SET[3]3"
+      ]
+    }
+  },
+  "1260016": {
+    "id": 1260016,
+    "name": "[Ep18] False Magician",
+    "name_k": "[Ep18] 거짓된 술사",
+    "description": "2 pieces: Magic damage of all properties + 1% per 5 enhancement levels.\n3 pieces: Magic damage of all properties + 2%.",
+    "description_k": "2개: 5강화 당, 모든 속성 마법 데미지 1%씩 증가.\n3개: 모든 속성 마법 데미지 2%씩 추가 증가.",
+    "script": {
+      "m_my_element_all": [
+        "SET[2]5---1",
+        "SET[3]2"
+      ]
+    }
+  },
+  "1260017": {
+    "id": 1260017,
+    "name": "[Ep18] False Shooter",
+    "name_k": "[Ep18] 거짓된 사수",
+    "description": "2 pieces: Ranged physical damage + 1% per 5 enhancement levels.\n3 pieces: Ranged physical damage + 3%.",
+    "description_k": "2개: 5강화 당, 원거리 물리 데미지 1%씩 증가.\n3개: 원거리 물리 데미지 3% 추가 증가.",
+    "script": {
+      "range": [
+        "SET[2]5---1",
+        "SET[3]3"
+      ]
+    }
+  },
+  "1260018": {
+    "id": 1260018,
+    "name": "[Ep18] Ashy Forest",
+    "name_k": "[Ep18] 회색 숲",
+    "description": "2 pieces: Critical damage + 2%.\n3 pieces: CRI + 3, plus 1 per 3 enhancement levels.\n4 pieces: Critical damage + 3%.",
+    "description_k": "2개: 크리티컬 데미지 2% 증가.\n3개: CRI + 3. 3강화 당, CRI + 1 추가 증가.\n4개: 크리티컬 데미지 3% 추가 증가.",
+    "script": {
+      "criDmg": [
+        "SET[2]2",
+        "SET[4]3"
+      ],
+      "cri": [
+        "SET[3]3",
+        "SET[3]3---1"
+      ]
+    }
+  },
+  "1260019": {
+    "id": 1260019,
+    "name": "[Ep18] Lava Zone",
+    "name_k": "[Ep18] 용암지대",
+    "description": "2 pieces: Dark magic damage + 3%.\n3 pieces: Earth magic damage + 3%. Fire magic damage + 2% per 3 enhancement levels.",
+    "description_k": "2개: 암속성 마법 데미지 3% 증가.\n3개: 지속성 마법 데미지 3% 증가. 3강화 당, 화속성 마법 데미지 2%씩 증가.",
+    "script": {
+      "m_my_element_dark": [
+        "SET[2]3"
+      ],
+      "m_my_element_earth": [
+        "SET[3]3"
+      ],
+      "m_my_element_fire": [
+        "SET[3]3---2"
+      ]
+    }
+  },
+  "1260020": {
+    "id": 1260020,
+    "name": "[Ep18] Grey Wilderness",
+    "name_k": "[Ep18] 잿빛 황야",
+    "description": "2 pieces: ATK and MATK + 10, plus 3 per 3 enhancement levels.\n4 pieces: Variable cast time and after-attack delay - 1% per 3 enhancement levels.\n6 pieces: Max HP and SP + 2%, plus 1% per 3 enhancement levels.",
+    "description_k": "2개: ATK + 10, MATK + 10. 3강화 당, ATK + 3, MATK + 3씩 추가 증가.\n4개: 3강화 당, 변동 캐스팅 1%씩 감소, 공격 속도 증가(공격 후 딜레이 1%씩 감소).\n6개: MHP + 2%, MSP + 2%. 3강화 당, MHP + 1%, MSP + 1% 추가 증가.",
+    "script": {
+      "atk": [
+        "SET[2]10",
+        "SET[2]3---3"
+      ],
+      "matk": [
+        "SET[2]10",
+        "SET[2]3---3"
+      ],
+      "vct": [
+        "SET[4]3---1"
+      ],
+      "aspdPercent": [
+        "SET[4]3---1"
+      ],
+      "hpPercent": [
+        "SET[6]2",
+        "SET[6]3---1"
+      ],
+      "spPercent": [
+        "SET[6]2",
+        "SET[6]3---1"
+      ]
+    }
+  },
+  "1260021": {
+    "id": 1260021,
+    "name": "[Ep18] Burning Fang",
+    "name_k": "[Ep18] 불타는 송곳니",
+    "description": "2 pieces: When hit, has a 2% chance to recover 200 SP per second for 4 seconds.\n3 pieces: Skill SP cost - 5%, plus an additional 2% reduction per 3 enhancement levels.",
+    "description_k": "2개: 피격 시, 2% 확률로 1초마다 SP 200씩 4회 회복.\n3개: 스킬 사용 시 SP 소모량 5% 추가 감소. 3강화 당, 스킬 사용 시 SP 소모량 2%씩 추가 감소.",
+    "script": {}
+  },
+  "1260023": {
+    "id": 1260023,
+    "name": "[Ep19] Snow Flower Armor",
+    "name_k": "[Ep19] 설화의 방어구",
+    "description": "2 pieces: Physical and magical damage against Episode 19 monsters + 10%, plus 1% per 3 enhancement levels.",
+    "description_k": "2개: 에피소드19 몬스터에게 주는 물리/마법 데미지 10% 증가. 3강화 당, 에피소드19 몬스터에게 주는 물리/마법 데미지 1%씩 추가 증가.",
+    "script": {
+      "p_final": [
+        "SET[2]SPAWN[jor_tail||jor_tail2||jor_ab01||jor_ab02||jor_dun01]10",
+        "SET[2]SPAWN[jor_tail||jor_tail2||jor_ab01||jor_ab02||jor_dun01]3---1"
+      ],
+      "m_final": [
+        "SET[2]SPAWN[jor_tail||jor_tail2||jor_ab01||jor_ab02||jor_dun01]10",
+        "SET[2]SPAWN[jor_tail||jor_tail2||jor_ab01||jor_ab02||jor_dun01]3---1"
+      ]
+    }
+  },
+  "1260024": {
+    "id": 1260024,
+    "name": "[Ep19] Glacier Weapon",
+    "name_k": "[Ep19] 빙하의 무기",
+    "description": "2 pieces: ATK and MATK + 35.\n4 pieces: P.ATK and S.MATK + 2, plus 1 per 5 enhancement levels.\n6 pieces: Melee and ranged physical damage + 4%. Magic damage of all properties + 3%.",
+    "description_k": "2개: ATK + 35, MATK + 35.\n4개: P.ATK + 2, S.MATK + 2. 5강화 당, P.ATK + 1, S.MATK + 1씩 추가증가.\n6개: 근접 물리 데미지 4% 증가, 원거리 물리 데미지 4% 증가, 모든 속성 마법 데미지 3% 증가,",
+    "script": {
+      "atk": [
+        "SET[2]35"
+      ],
+      "matk": [
+        "SET[2]35"
+      ],
+      "pAtk": [
+        "SET[4]2",
+        "SET[4]5---1"
+      ],
+      "sMatk": [
+        "SET[4]2",
+        "SET[4]5---1"
+      ],
+      "melee": [
+        "SET[6]4"
+      ],
+      "range": [
+        "SET[6]4"
+      ],
+      "m_my_element_all": [
+        "SET[6]3"
+      ]
+    }
+  },
+  "1260025": {
+    "id": 1260025,
+    "name": "[Ep19] Ulra Limacina",
+    "name_k": "[Ep19] 울라 리마키나",
+    "description": "2 pieces: RES and MRES + 55. Per 3 enhancement levels, WIS and STA + 2, and RES and MRES + 5.",
+    "description_k": "2개: RES + 55, MRES + 55. 3강화 당, WIS, STA + 2씩 증가, RES + 5, MRES + 5씩 추가증가.",
+    "script": {
+      "res": [
+        "SET[2]55",
+        "SET[2]3---5"
+      ],
+      "mres": [
+        "SET[2]55",
+        "SET[2]3---5"
+      ],
+      "wis": [
+        "SET[2]3---2"
+      ],
+      "sta": [
+        "SET[2]3---2"
+      ]
+    }
+  },
+  "1260027": {
+    "id": 1260027,
+    "name": "[Ep19] Snow Field",
+    "name_k": "[Ep19] 설원",
+    "description": "2 pieces: P.ATK + 2. Skill SP cost + 5%. Ranged physical damage + 1% per 3 enhancement levels.\n3 pieces: Ranged physical damage + 4%. Skill SP cost - 5%.",
+    "description_k": "2개: P.ATK + 2, 스킬 사용 시 SP 소모량 5% 증가. 3강화 당, 원거리 물리 데미지 1%, 증가.\n3개: 원거리 물리 데미지 4% 추가 증가, 스킬 사용 시 SP 소모량 5% 감소.",
+    "script": {
+      "pAtk": [
+        "SET[2]2"
+      ],
+      "range": [
+        "SET[2]3---1",
+        "SET[3]4"
+      ]
+    }
+  },
+  "1260028": {
+    "id": 1260028,
+    "name": "[Ep19] Family",
+    "name_k": "[Ep19] 가족",
+    "description": "2 pieces: Max HP and SP + 1% per 5 enhancement levels.\n3 pieces: Max HP and SP + 4%.",
+    "description_k": "2개: 5강화 당, MHP + 1%, MSP + 1%씩 증가.\n3개: MHP + 4%, MSP + 4%.",
+    "script": {
+      "hpPercent": [
+        "SET[2]5---1",
+        "SET[3]4"
+      ],
+      "spPercent": [
+        "SET[2]5---1",
+        "SET[3]4"
+      ]
+    }
+  },
+  "1260029": {
+    "id": 1260029,
+    "name": "[Ep19] Foreign Object",
+    "name_k": "[Ep19] 이물질",
+    "description": "2 pieces: CRI - 3 and critical damage - 4%.\n3 pieces: C.Rate + 1. Per 3 enhancement levels, CRI + 2 and critical damage + 2%.",
+    "description_k": "2개: CRI - 3, 크리티컬 데미지 4% 감소.\n3개: C.Rate + 1. 3강화 당, CRI +2씩, 크리티컬 데미지 2%씩 증가.",
+    "script": {
+      "cri": [
+        "SET[2]-3",
+        "SET[3]3---2"
+      ],
+      "criDmg": [
+        "SET[2]-4",
+        "SET[3]3---2"
+      ],
+      "cRate": [
+        "SET[3]1"
+      ]
+    }
+  },
+  "1260030": {
+    "id": 1260030,
+    "name": "[Ep19] Semi-basement",
+    "name_k": "[Ep19] 반지하",
+    "description": "2 pieces: S.MATK + 3. Skill SP cost + 5%. Water, Poison, Dark, and Ghost magic damage + 1% per 5 enhancement levels.\n3 pieces: Water, Poison, Dark, and Ghost magic damage + 5%. Skill SP cost - 5%.",
+    "description_k": "2개: S.MATK + 3, 스킬 사용 시 SP 소모량 5% 증가. 5강화 당, 수, 독, 암, 염속성 마법데미지 1% 증가.\n3개: 수, 독, 암, 염속성 마법데미지 5% 증가. 스킬 사용 시 SP 소모량 5% 감소.",
+    "script": {
+      "sMatk": [
+        "SET[2]3"
+      ],
+      "m_my_element_water": [
+        "SET[2]5---1",
+        "SET[3]5"
+      ],
+      "m_my_element_poison": [
+        "SET[2]5---1",
+        "SET[3]5"
+      ],
+      "m_my_element_dark": [
+        "SET[2]5---1",
+        "SET[3]5"
+      ],
+      "m_my_element_ghost": [
+        "SET[2]5---1",
+        "SET[3]5"
+      ]
+    }
+  },
+  "1260031": {
+    "id": 1260031,
+    "name": "[Ep19] Rgan",
+    "name_k": "[Ep19] 르간",
+    "description": "2 pieces: P.ATK + 2. Skill SP cost + 5%. Melee physical damage + 1% per 3 enhancement levels.\n3 pieces: Melee physical damage + 4%. Skill SP cost - 5%.",
+    "description_k": "2개: P.ATK + 2, 스킬 사용 시 SP 소모량 5% 증가. 3강화 당, 근접 물리 데미지 1%, 증가.\n3개: 근접 물리 데미지 4% 추가 증가, 스킬 사용 시 SP 소모량 5% 감소.",
+    "script": {
+      "pAtk": [
+        "SET[2]2"
+      ],
+      "melee": [
+        "SET[2]3---1",
+        "SET[3]4"
+      ]
+    }
+  },
+  "1260032": {
+    "id": 1260032,
+    "name": "[Ep19] Rabre Collector",
+    "name_k": "[Ep19] 라브르 수집기",
+    "description": "2 pieces: Physical and magical damage against Plant monsters + 6%, plus 3% per 5 enhancement levels.\n3 pieces: Physical and magical damage against Fish monsters + 6%, plus 3% per 5 enhancement levels.\n4 pieces: Physical and magical damage against Insect monsters + 6%, plus 3% per 5 enhancement levels.",
+    "description_k": "2개: 식물형 몬스터에게 주는 물리/마법 데미지 6% 증가. 5강화 당, 식물형 몬스터에게 주는. 물리/마법 데미지 3%씩 추가 증가.\n3개: 어패형 몬스터에게 주는 물리/마법 데미지 6% 증가. 5강화 당, 어패형 몬스터에게 주는 물리/마법 데미지 3%씩 추가 증가.\n4개: 곤충형 몬스터에게 주는 물리/마법 데미지 6% 증가. 5강화 당, 곤충형 몬스터에게 주는 물리/마법 데미지 3%씩 추가 증가.",
+    "script": {
+      "p_race_plant": [
+        "SET[2]6",
+        "SET[2]5---3"
+      ],
+      "m_race_plant": [
+        "SET[2]6",
+        "SET[2]5---3"
+      ],
+      "p_race_fish": [
+        "SET[3]6",
+        "SET[3]5---3"
+      ],
+      "m_race_fish": [
+        "SET[3]6",
+        "SET[3]5---3"
+      ],
+      "p_race_insect": [
+        "SET[4]6",
+        "SET[4]5---3"
+      ],
+      "m_race_insect": [
+        "SET[4]6",
+        "SET[4]5---3"
+      ]
+    }
+  },
+  "1260037": {
+    "id": 1260037,
+    "name": "[Ep20] Glacier",
+    "name_k": "[Ep20] 글레이시아",
+    "description": "2 pieces: Physical and magical damage against Episode 20 monsters + 1% per 3 enhancement levels.\n3 pieces: Physical and magical damage against Episode 20 monsters + 7%.",
+    "description_k": "2개: 3강화 당, 에피소드 20 몬스터에게 주는 물리/마법 데미지 1%씩 증가.\n3개: 에피소드 20 몬스터에게 주는 물리/마법 데미지 7% 증가.",
+    "script": {
+      "p_final": [
+        "SET[2]SPAWN[ep20]3---1",
+        "SET[3]SPAWN[ep20]7"
+      ],
+      "m_final": [
+        "SET[2]SPAWN[ep20]3---1",
+        "SET[3]SPAWN[ep20]7"
+      ]
+    }
+  },
+  "1260038": {
+    "id": 1260038,
+    "name": "[Ep20] Sanctuary",
+    "name_k": "[Ep20] 성지청소",
+    "description": "2 pieces: Max HP + 2%; POW and CON + 3. Max HP and SP + 1% per 5 enhancement levels.\n3 pieces: Max HP + 5%; POW and CON + 5. Per 3 enhancement levels, Max HP + 1% and POW and CON + 1.",
+    "description_k": "2개: MHP + 2%, POW, CON + 3. 5강화 당, MHP + 1%, MSP + 1%씩 추가 증가.\n3개: MHP + 5%, POW, CON + 5 추가 증가. 3강화 당, MHP + 1%, POW, CON + 1씩 추가 증가.",
+    "script": {
+      "hpPercent": [
+        "SET[2]2",
+        "SET[2]5---1",
+        "SET[3]5",
+        "SET[3]3---1"
+      ],
+      "spPercent": [
+        "SET[2]5---1"
+      ],
+      "pow": [
+        "SET[2]3",
+        "SET[3]5",
+        "SET[3]3---1"
+      ],
+      "con": [
+        "SET[2]3",
+        "SET[3]5",
+        "SET[3]3---1"
+      ]
+    }
+  },
+  "1260040": {
+    "id": 1260040,
+    "name": "[Ep20] Guardian",
+    "name_k": "[Ep20] 수호대",
+    "description": "2 pieces: Variable cast time - 7%, plus an additional 1% reduction per 5 enhancement levels. P.ATK + 2.\n3 pieces: Melee and ranged physical damage + 4%. Skill SP cost - 4%.",
+    "description_k": "2개: 변동 캐스팅 7% 감소, P.ATK + 2. 5강화 당, 변동 캐스팅 1%씩 추가 감소.\n3개: 근접 및 원거리 물리 데미지 4% 증가, 스킬 사용 시 SP 소모량 4% 감소.",
+    "script": {
+      "vct": [
+        "SET[2]7",
+        "SET[2]5---1"
+      ],
+      "pAtk": [
+        "SET[2]2"
+      ],
+      "melee": [
+        "SET[3]4"
+      ],
+      "range": [
+        "SET[3]4"
+      ]
+    }
+  },
+  "1260041": {
+    "id": 1260041,
+    "name": "[Ep20] Angel Snail",
+    "name_k": "[Ep20] 천사 달팽이",
+    "description": "2 pieces: Max HP + 2%; SPL and CON + 3. Max HP and SP + 1% per 5 enhancement levels.\n3 pieces: Max HP + 5%; SPL and CON + 5. Per 3 enhancement levels, Max HP + 1% and SPL and CON + 1.",
+    "description_k": "2개: MHP + 2%, SPL, CON + 3. 5강화 당, MHP + 1%, MSP + 1%씩 추가 증가.\n3개: MHP + 5%, SPL, CON + 5 추가 증가. 3강화 당, MHP + 1%, SPL, CON + 1씩 추가 증가.",
+    "script": {
+      "hpPercent": [
+        "SET[2]2",
+        "SET[2]5---1",
+        "SET[3]5",
+        "SET[3]3---1"
+      ],
+      "spPercent": [
+        "SET[2]5---1"
+      ],
+      "spl": [
+        "SET[2]3",
+        "SET[3]5",
+        "SET[3]3---1"
+      ],
+      "con": [
+        "SET[2]3",
+        "SET[3]5",
+        "SET[3]3---1"
+      ]
+    }
+  },
+  "1260042": {
+    "id": 1260042,
+    "name": "[Ep20] Glacial Daily Life",
+    "name_k": "[Ep20] 빙하의 일상",
+    "description": "2 pieces: Variable cast time - 7%, plus an additional 1% reduction per 5 enhancement levels. S.MATK + 2.\n3 pieces: Fire, Wind, Holy, and Neutral magic damage + 5%. Skill SP cost - 4%.",
+    "description_k": "2개: 변동 캐스팅 7% 감소, S.MATK + 2. 5강화 당, 변동 캐스팅 1%씩 추가 감소.\n3개: 화속성, 풍속성, 성속성, 무속성 마법 데미지 5% 증가, 스킬 사용 시 SP 소모량 4% 감소.",
+    "script": {
+      "vct": [
+        "SET[2]7",
+        "SET[2]5---1"
+      ],
+      "sMatk": [
+        "SET[2]2"
+      ],
+      "m_my_element_fire": [
+        "SET[3]5"
+      ],
+      "m_my_element_wind": [
+        "SET[3]5"
+      ],
+      "m_my_element_holy": [
+        "SET[3]5"
+      ],
+      "m_my_element_neutral": [
+        "SET[3]5"
+      ]
+    }
+  },
+  "1260043": {
+    "id": 1260043,
+    "name": "[Ep20] Retire",
+    "name_k": "[Ep20] 전역",
+    "description": "2 pieces: CRI + 3 and critical damage + 3%.\n4 pieces: CRI + 5, critical damage + 10%, and C.Rate + 3.",
+    "description_k": "2개: CRI + 3, 크리티컬 데미지 3%증가.\n4개: CRI + 5, 크리티컬 데미지 10% 추가 증가, C.Rate + 3.",
+    "script": {
+      "cri": [
+        "SET[2]3",
+        "SET[4]5"
+      ],
+      "criDmg": [
+        "SET[2]3",
+        "SET[4]10"
+      ],
+      "cRate": [
+        "SET[4]3"
+      ]
+    }
+  },
+  "1260044": {
+    "id": 1260044,
+    "name": "[Ep20] Roots",
+    "name_k": "[Ep20] 뿌리",
+    "description": "2 pieces: Melee and ranged physical damage + 4%. Magic damage of all properties + 3%.\n4 pieces: RES and MRES + 15, plus 3 per 3 enhancement levels.\n5 pieces: After-cast delay - 5%, plus an additional 1% reduction per 3 enhancement levels.",
+    "description_k": "2개: 근접 및 원거리 물리 데미지 4% 증가. 모든 속성 마법 데미지 3% 증가.\n4개: RES + 15, MRES + 15. 3강화 당, RES + 3, MRES + 3씩 추가 증가.\n5개: 글로벌 쿨타임 5% 감소. 3강화 당, 글로벌 쿨타임 1%씩 추가 감소.",
+    "script": {
+      "melee": [
+        "SET[2]4"
+      ],
+      "range": [
+        "SET[2]4"
+      ],
+      "m_my_element_all": [
+        "SET[2]3"
+      ],
+      "res": [
+        "SET[4]15",
+        "SET[4]3---3"
+      ],
+      "mres": [
+        "SET[4]15",
+        "SET[4]3---3"
+      ],
+      "acd": [
+        "SET[5]5",
+        "SET[5]3---1"
+      ]
+    }
+  },
+  "1260045": {
+    "id": 1260045,
+    "name": "[Ch1] Entwined Magical Equipment",
+    "name_k": "[Ch1] 뒤엉킨 마력의 장비",
+    "description": "2 pieces: Physical and magical damage against monsters in Destroyed Valkyrie Realm + 2%, plus 3% per 3 enhancement levels.",
+    "description_k": "2개: 파괴된 발키리렐름에 등장하는 몬스터에게 주는 물리/마법 데미지 2% 증가.   3강화 당, 파괴된 발키리렐름에 등장하는 몬스터에게 주는 물리/마법 데미지 3%씩 추가 증가.",
+    "script": {
+      "p_final": [
+        "SET[2]SPAWN[hem_dun02]2",
+        "SET[2]SPAWN[hem_dun02]3---3"
+      ],
+      "m_final": [
+        "SET[2]SPAWN[hem_dun02]2",
+        "SET[2]SPAWN[hem_dun02]3---3"
+      ]
+    }
+  },
+  "1260048": {
+    "id": 1260048,
+    "name": "[Ep21] Gaebolg",
+    "name_k": "[Ep21] 게오보르그",
+    "description": "2 pieces: Physical and magical damage against Episode 21 monsters + 7%, plus 1% per 3 enhancement levels.",
+    "description_k": "2개: 에피소드 21 몬스터에게 주는 물리/마법 데미지 7% 증가.   3강화 당, 에피소드 21 몬스터에게 주는 물리/마법 데미지 1%씩 추가 증가.",
+    "script": {
+      "p_final": [
+        "SET[2]SPAWN[jor_sklf1||jor_sklf2||jor_base]7",
+        "SET[2]SPAWN[jor_sklf1||jor_sklf2||jor_base]3---1"
+      ],
+      "m_final": [
+        "SET[2]SPAWN[jor_sklf1||jor_sklf2||jor_base]7",
+        "SET[2]SPAWN[jor_sklf1||jor_sklf2||jor_base]3---1"
+      ]
+    }
+  },
+  "1260049": {
+    "id": 1260049,
+    "name": "[Ep21] Ice Seashore",
+    "name_k": "[Ep21] 얼음해안",
+    "description": "2 pieces: Physical and magical damage against Undead-race and Insect monsters + 10%.\n3 pieces: Physical and magical damage against Small enemies + 3%, plus 1% per 3 enhancement levels.",
+    "description_k": "2개: 불사형, 곤충 몬스터에게 주는 물리/마법 데미지 10% 증가.\n3개: 소형 적에게 주는 물리/마법 데미지 3% 증가.   3강화 당, 소형 적에게 주는 물리/마법 데미지 1%씩 추가 증가.",
+    "script": {
+      "p_race_undead": [
+        "SET[2]10"
+      ],
+      "m_race_undead": [
+        "SET[2]10"
+      ],
+      "p_race_insect": [
+        "SET[2]10"
+      ],
+      "m_race_insect": [
+        "SET[2]10"
+      ],
+      "p_size_s": [
+        "SET[3]3",
+        "SET[3]3---1"
+      ],
+      "m_size_s": [
+        "SET[3]3",
+        "SET[3]3---1"
+      ]
+    }
+  },
+  "1260050": {
+    "id": 1260050,
+    "name": "[Ep21] Yosker Yorker",
+    "name_k": "[Ep21] 요스커 요르커",
+    "description": "2 pieces: Melee physical damage + 4%, plus 1% per 3 enhancement levels.",
+    "description_k": "2개: 근접 물리 데미지 4% 증가.   3강화 당, 근접 물리 데미지 1%씩 추가 증가.",
+    "script": {
+      "melee": [
+        "SET[2]4",
+        "SET[2]3---1"
+      ]
+    }
+  },
+  "1260052": {
+    "id": 1260052,
+    "name": "[Ep21] Administrators",
+    "name_k": "[Ep21] 관리직",
+    "description": "2 pieces: Magic damage against Medium and Large enemies + 2%, plus 1% per 3 enhancement levels.\n3 pieces: Magic damage against Medium and Large enemies + 3%.",
+    "description_k": "2개: 중형 적, 대형 몬스터에게 주는 마법 데미지 2% 증가.   3강화 당, 중형 적, 대형 몬스터에게 주는 마법 데미지 1%씩 추가 증가.\n3개: 중형 적, 대형 몬스터에게 주는 마법 데미지 3% 추가 증가.",
+    "script": {
+      "m_size_m": [
+        "SET[2]2",
+        "SET[2]3---1",
+        "SET[3]3"
+      ],
+      "m_size_l": [
+        "SET[2]2",
+        "SET[2]3---1",
+        "SET[3]3"
+      ]
+    }
+  },
+  "1260053": {
+    "id": 1260053,
+    "name": "[Ep21] Purification Activity",
+    "name_k": "[Ep21] 정화활동",
+    "description": "2 pieces: Ranged physical damage + 4%, plus 1% per 3 enhancement levels.\n3 pieces: C.Rate + 3 and critical damage + 12%.\n5 pieces: Variable cast time - 6%, plus an additional 1% reduction per 3 enhancement levels.",
+    "description_k": "2개: 원거리 물리 데미지 4% 증가.   3강화 당, 원거리 물리 데미지 1%씩 추가 증가.\n3개: C.Rate + 3, 크리티컬 데미지 12% 증가.\n5개: 변동 캐스팅 6% 감소.   3강화 당, 변동 캐스팅 1%씩 추가 감소.",
+    "script": {
+      "range": [
+        "SET[2]4",
+        "SET[2]3---1"
+      ],
+      "cRate": [
+        "SET[3]3"
+      ],
+      "criDmg": [
+        "SET[3]12"
+      ],
+      "vct": [
+        "SET[5]6",
+        "SET[5]3---1"
+      ]
+    }
+  },
+  "1260054": {
+    "id": 1260054,
+    "name": "[Ep21] Military Aid",
+    "name_k": "[Ep21] 대민지원",
+    "description": "2 pieces: Max SP + 5%, plus 2% per 3 enhancement levels.\n4 pieces: After-cast delay - 5%, plus an additional 1% reduction per 5 enhancement levels.",
+    "description_k": "2개: MSP + 5%.   3강화 당, MSP + 2%씩 추가 증가.\n4개: 글로벌 쿨타임 5% 감소.   5강화 당, 글로벌 쿨타임 1%씩 추가 감소.",
+    "script": {
+      "spPercent": [
+        "SET[2]5",
+        "SET[2]3---2"
+      ],
+      "acd": [
+        "SET[4]5",
+        "SET[4]5---1"
+      ]
+    }
+  },
+  "1260059": {
+    "id": 1260059,
+    "name": "[Ch1] Fire",
+    "name_k": "[Ch1] 불",
+    "description": "2 pieces: Magic damage against Normal and Boss enemies + 5%, plus 1% per 3 enhancement levels.\n3 pieces: Magic damage against Boss enemies + 15%.",
+    "description_k": "2개: 일반 및 보스 등급 적에게 주는 마법 데미지 5% 증가. 3강화 당, 일반 및 보스 등급 적에게 주는 마법 데미지 1%씩 추가 증가.\n3개: 보스 등급 적에게 주는 마법 데미지 15% 추가 증가.",
+    "script": {
+      "m_class_normal": [
+        "SET[2]5",
+        "SET[2]3---1"
+      ],
+      "m_class_boss": [
+        "SET[2]5",
+        "SET[2]3---1",
+        "SET[3]15"
+      ]
+    }
+  },
+  "1260060": {
+    "id": 1260060,
+    "name": "[Ch1] Predator",
+    "name_k": "[Ch1] 포식자",
+    "description": "2 pieces: Per enhancement level, recover 35 HP and 20 SP when killing an enemy with targeted magic, and gain 5% Fire, Ghost, Holy, and Neutral magic damage.",
+    "description_k": "2개: 1강화 당, 대상 지정 마법 공격으로 적을 처치 시 HP 35, SP 20씩 회복, 화, 염, 성, 무속성 마법 데미지 5%씩 증가.",
+    "script": {
+      "m_my_element_fire": [
+        "SET[2]1---5"
+      ],
+      "m_my_element_ghost": [
+        "SET[2]1---5"
+      ],
+      "m_my_element_holy": [
+        "SET[2]1---5"
+      ],
+      "m_my_element_neutral": [
+        "SET[2]1---5"
+      ]
+    }
+  },
+  "1260061": {
+    "id": 1260061,
+    "name": "[Ch1] Uncanny Fruit",
+    "name_k": "[Ch1] 기괴한 열매",
+    "description": "2 pieces: DEF + 150 and MDEF + 15. Per 3 enhancement levels, DEF + 15 and MDEF + 2.\n3 pieces: Monster EXP + 3%.",
+    "description_k": "2개: DEF + 150, MDEF + 15. 3강화 당, DEF + 15, MDEF + 2씩 추가 증가.\n3개: 몬스터 사냥 시 얻는 경험치 + 3%.",
+    "script": {
+      "def": [
+        "SET[2]150",
+        "SET[2]3---15"
+      ],
+      "mdef": [
+        "SET[2]15",
+        "SET[2]3---2"
+      ],
+      "exp": [
+        "SET[3]3"
+      ]
+    }
+  },
+  "1260062": {
+    "id": 1260062,
+    "name": "[Ch1] Junkyard",
+    "name_k": "[Ch1] 폐기장",
+    "description": "2 pieces: Per 3 enhancement levels, POW, CON, SPL, and CRT + 1, and P.ATK and S.MATK + 3.\n3 pieces: After-cast delay - 3%, plus an additional 1% reduction per 3 enhancement levels.",
+    "description_k": "2개: 3강화 당, POW, CON, SPL, CRT +1씩 증가, P.ATK + 3, S.MATK + 3씩 증가.\n3개: 글로벌 쿨타임 3% 감소. 3강화 당, 글로벌 쿨타임 1%씩 추가 감소.",
+    "script": {
+      "pow": [
+        "SET[2]3---1"
+      ],
+      "con": [
+        "SET[2]3---1"
+      ],
+      "spl": [
+        "SET[2]3---1"
+      ],
+      "crt": [
+        "SET[2]3---1"
+      ],
+      "pAtk": [
+        "SET[2]3---3"
+      ],
+      "sMatk": [
+        "SET[2]3---3"
+      ],
+      "acd": [
+        "SET[3]3",
+        "SET[3]3---1"
+      ]
+    }
+  },
+  "1260063": {
+    "id": 1260063,
+    "name": "[Ch1] Noise",
+    "name_k": "[Ch1] 잡음",
+    "description": "2 pieces: Per 3 enhancement levels, POW, CON, SPL, and CRT + 1, and P.ATK and S.MATK + 3.\n3 pieces: After-attack delay - 5%, plus an additional 1% reduction per 3 enhancement levels.",
+    "description_k": "2개: 3강화 당, POW, CON, SPL, CRT +1씩 증가, P.ATK + 3, S.MATK + 3씩 증가.\n3개: 공격속도 증가(공격 후 딜레이 5% 감소). 3강화 당, 공격속도 추가 증가. (공격 후 딜레이 1%씩 추가 감소).",
+    "script": {
+      "pow": [
+        "SET[2]3---1"
+      ],
+      "con": [
+        "SET[2]3---1"
+      ],
+      "spl": [
+        "SET[2]3---1"
+      ],
+      "crt": [
+        "SET[2]3---1"
+      ],
+      "pAtk": [
+        "SET[2]3---3"
+      ],
+      "sMatk": [
+        "SET[2]3---3"
+      ],
+      "aspdPercent": [
+        "SET[3]5",
+        "SET[3]3---1"
+      ]
+    }
+  },
+  "1260064": {
+    "id": 1260064,
+    "name": "[Ch1] Creepy Flower Garden",
+    "name_k": "[Ch1] 섬뜩한 꽃밭",
+    "description": "2 pieces: HIT + 50, plus 4 per 3 enhancement levels.\n3 pieces: Variable cast time - 4%, plus an additional 1% reduction per 3 enhancement levels.",
+    "description_k": "2개: HIT + 50. 3강화 당, HIT + 4씩 추가 증가.\n3개: 변동 캐스팅 4%감소. 3강화 당, 변동 캐스팅 1%씩 추가 감소.",
+    "script": {
+      "hit": [
+        "SET[2]50",
+        "SET[2]3---4"
+      ],
+      "vct": [
+        "SET[3]4",
+        "SET[3]3---1"
+      ]
+    }
+  },
+  "1260065": {
+    "id": 1260065,
+    "name": "[Ch1] Toxic Sidekick",
+    "name_k": "[Ch1] 유해조수",
+    "description": "2 pieces: Melee and ranged physical damage + 5%.\n3 pieces: Hit physical damage + 5%, plus 1% per 3 enhancement levels.",
+    "description_k": "2개: 근접 및 원거리 물리 데미지 5% 증가.\n3개: 명중 물리 데미지 5% 증가. 3강화 당, 명중 물리 데미지 1%씩 추가 증가.",
+    "script": {
+      "melee": [
+        "SET[2]5"
+      ],
+      "range": [
+        "SET[2]5"
+      ],
+      "hitDmg": [
+        "SET[3]5",
+        "SET[3]3---1"
+      ]
+    }
+  },
+  "1260066": {
+    "id": 1260066,
+    "name": "[Ch1] Small and Warm",
+    "name_k": "[Ch1] 작고 따듯한",
+    "description": "2 pieces: Variable cast time - 3%.\n3 pieces: Water, Wind, and Earth magic damage + 3%.\n4 pieces: Variable cast time - 5%. Water, Wind, and Earth magic damage + 7%.",
+    "description_k": "2개: 변동 캐스팅 3% 감소.\n3개: 수, 풍, 지속성 마법 데미지 3% 증가.\n4개: 변동 캐스팅 5% 추가 감소. 수, 풍, 지속성 마법 데미지 7% 추가 증가.",
+    "script": {
+      "vct": [
+        "SET[2]3",
+        "SET[4]5"
+      ],
+      "m_my_element_water": [
+        "SET[3]3",
+        "SET[4]7"
+      ],
+      "m_my_element_wind": [
+        "SET[3]3",
+        "SET[4]7"
+      ],
+      "m_my_element_earth": [
+        "SET[3]3",
+        "SET[4]7"
+      ]
+    }
+  },
+  "1260100": {
+    "id": 1260100,
+    "name": "[Ch2] Blue Flame Equipment",
+    "name_k": "[Ch2] 청염의 장비",
+    "description": "2 pieces: Physical and magical damage against Chapter 2 monsters + 6%, plus 2% per 3 enhancement levels.",
+    "description_k": "2개: 챕터2 몬스터에게 주는 물리/마법 데미지 6% 증가.   3강화 당, 챕터2 몬스터에게 주는 물리/마법 데미지 2%씩 추가 증가.",
+    "script": {}
+  },
+  "1260101": {
+    "id": 1260101,
+    "name": "[Ch2] Dizzying Applause",
+    "name_k": "[Ch2] 아찔한 박수",
+    "description": "2 pieces: Physical and magical damage against Normal monsters + 7%.\n3 pieces: Physical and magical damage against Normal monsters + 15%, plus 3% per 3 enhancement levels.",
+    "description_k": "2개: 일반형 몬스터에게 주는 물리/마법 데미지 7% 증가.\n3개: 일반형 몬스터에게 주는 물리/마법 데미지 15% 추가 증가. 3강화 당, 일반형 몬스터에게 주는 물리/마법 데미지 3%씩 추가 증가.",
+    "script": {
+      "p_class_normal": [
+        "SET[2]7",
+        "SET[3]15",
+        "SET[3]3---3"
+      ],
+      "m_class_normal": [
+        "SET[2]7",
+        "SET[3]15",
+        "SET[3]3---3"
+      ]
+    }
+  },
+  "1260102": {
+    "id": 1260102,
+    "name": "[Ch2] Da Bull Long",
+    "name_k": "[Ch2] 대 불 롱",
+    "description": "2 pieces: Hit physical damage + 15% and Perfect Hit + 20%.\n3 pieces: Per 3 enhancement levels, hit physical damage + 5% and Perfect Hit + 3%.",
+    "description_k": "2개: 명중 물리데미지 15% 증가, 유도 공격 확률 + 20%.\n3개: 3강화 당, 명중 물리데미지 5%씩 추가 증가, 유도 공격 확률 + 3%씩 추가 증가.",
+    "script": {
+      "hitDmg": [
+        "SET[2]15",
+        "SET[3]3---5"
+      ],
+      "perfectHit": [
+        "SET[2]20",
+        "SET[3]3---3"
+      ]
+    }
+  },
+  "1260103": {
+    "id": 1260103,
+    "name": "[Ch2] Falling Blossoms",
+    "name_k": "[Ch2] 낙화",
+    "description": "2 pieces: ASPD + 3. Normal melee and ranged physical attacks have a 5% chance to autocast Burning Flame Lv. 4. Physical attacks have a 5% chance to increase physical and magical damage against Normal and Boss monsters by 15% for 15 seconds; at +10 enhancement or higher, the bonus becomes 30%.",
+    "description_k": "2개: ASPD + 3, 일반 근접/ 원거리 물리 공격 시, 5%의 확률로 버닝 플레임 4레벨 발동,   물리 공격 시, 5% 확률로 15초간, 일반형/보스형 몬스터에게 주는 물리/마법 데미지 15% 증가.   10강화 이상 시, 일반형/보스형 몬스터에게 주는 물리/마법 데미지 30%로 증가.",
+    "script": {
+      "aspd": [
+        "SET[2]3"
+      ]
+    }
+  },
+  "1260104": {
+    "id": 1260104,
+    "name": "[Ch2] Muspelheim Management",
+    "name_k": "[Ch2] 무스펠하임 관리",
+    "description": "2 pieces: RES and MRES + 20, plus 5 per 3 enhancement levels.\n3 pieces: Max HP + 7%, plus 1% per 3 enhancement levels.",
+    "description_k": "2개: RES + 20, MRES + 20. 3강화 당, RES + 5, MRES + 5씩 추가 증가.\n3개: MHP + 7%. 3강화 당, MHP + 1%씩 추가 증가.",
+    "script": {
+      "res": [
+        "SET[2]20",
+        "SET[2]3---5"
+      ],
+      "mres": [
+        "SET[2]20",
+        "SET[2]3---5"
+      ],
+      "hpPercent": [
+        "SET[3]7",
+        "SET[3]3---1"
+      ]
+    }
+  },
+  "1260105": {
+    "id": 1260105,
+    "name": "[Ch2] Passion and Composure",
+    "name_k": "[Ch2] 열정과 냉정",
+    "description": "2 pieces: Skill SP cost - 6%. Healing effectiveness + 10%.\n3 pieces: Per 5 enhancement levels, skill SP cost - 4% and healing effectiveness + 3%.",
+    "description_k": "2개: 스킬 사용 시 SP 소모량 6% 감소, 힐량 10% 증가.\n3개: 5강화 당, 스킬 사용 시 SP 소모량 4%씩 추가 감소, 힐량 3%씩 추가 증가.",
+    "script": {
+      "hplus": [
+        "SET[2]10",
+        "SET[3]5---3"
+      ]
+    }
+  },
+  "1260106": {
+    "id": 1260106,
+    "name": "[Ch2] Candle in the Wind",
+    "name_k": "[Ch2] 바람앞 등불",
+    "description": "2 pieces: HIT + 30, plus 6 per 3 enhancement levels.\n3 pieces: Hit physical damage + 7%, plus 2% per 3 enhancement levels.",
+    "description_k": "2개: HIT + 30. 3강화 당, HIT + 6씩 추가 증가.\n3개: 명중 물리데미지 7% 증가. 3강화 당, 명중 물리데미지 2%씩 추가 증가.",
+    "script": {
+      "hit": [
+        "SET[2]30",
+        "SET[2]3---6"
+      ],
+      "hitDmg": [
+        "SET[3]7",
+        "SET[3]3---2"
+      ]
+    }
+  },
+  "1260107": {
+    "id": 1260107,
+    "name": "[Ch2] Stoking the Fire",
+    "name_k": "[Ch2] 군불",
+    "description": "2 pieces: Critical damage + 7%, plus 3% per 3 enhancement levels. C.Rate + 3.\n3 pieces: CRI + 8, plus 2 per 3 enhancement levels.",
+    "description_k": "2개: 크리티컬 데미지 7% 증가, C.rate + 3. 3강화 당, 크리티컬 데미지 3%씩 추가 증가.\n3개: CRI + 8. 3강화 당, CRI + 2씩 추가 증가.",
+    "script": {
+      "criDmg": [
+        "SET[2]7",
+        "SET[2]3---3"
+      ],
+      "cRate": [
+        "SET[2]3"
+      ],
+      "cri": [
+        "SET[3]8",
+        "SET[3]3---2"
+      ]
+    }
+  },
   "4000000000": {
     "id": 4000000000,
-    "name": "Doubtful Components",
-    "name_k": "의문의 부속품",
+    "name": "[Ep17] Doubtful Components",
+    "name_k": "[Ep17] 의문의 부속품",
     "description": "2 pieces : Every 3 enhancement rate, Atk + 2, Matk + 2.\n4 pieces : Increases physical and magical damage against all size enemies by 1%, Atk + 10, Matk + 10.",
-    "description_k": "2개 : 3강화 당, ATK + 2, MATK + 2씩 증가.\n4개 : 모든 크기의 몬스터에게 주는 물리 / 마법 데미지 +1%, ATK + 10, MATK + 10.",
+    "description_k": "2개: 3강화 당, ATK + 2, MATK + 2씩 증가.\n4개: 모든 크기의 몬스터에게 주는 물리 / 마법 데미지 +1%, ATK + 10, MATK + 10.",
+    "description_th": "2 ชิ้น: ทุก ๆ การอัพเกรด 3 ขั้น, ATK + 2, MATK + 2\n4 ชิ้น: เพิ่ม Damage ทางกายภาพ/เวทมนตร์ ต่อมอนสเตอร์ทุกขนาด 1%, ATK + 10, MATK + 10",
     "script": {
       "atk": [
         "SET[2]3---2",
@@ -24,10 +1228,10 @@
   },
   "4000000001": {
     "id": 4000000001,
-    "name": "Demigod",
-    "name_k": "반신",
+    "name": "[Ep18] Demigod",
+    "name_k": "[Ep18] 반신",
     "description": "2 pieces : Increases physical and magical damage against boss type monsters by 10%.\n3 pieces : Increases physical and magical damage against boss type monsters by 15%, every 3 enhancement rate, increases physical and magical damage against boss type monsters by additional 3%.",
-    "description_k": "2개 : 보스형 몬스터에게 주는 물리/마법 데미지 10% 증가.\n3개 : 보스형 몬스터에게 주는 물리/마법 데미지 15% 증가, 3강화 당, 보스형 몬스터에게 주는 물리/마법 데미지 3%씩 추가 증가.",
+    "description_k": "2개: 보스형 몬스터에게 주는 물리/마법 데미지 10% 증가.\n3개: 보스형 몬스터에게 주는 물리/마법 데미지 15% 증가. 3강화 당, 보스형 몬스터에게 주는 물리/마법 데미지 3%씩 추가 증가.",
     "script": {
       "p_class_boss": [
         "SET[2]10",
@@ -43,10 +1247,10 @@
   },
   "4000000002": {
     "id": 4000000002,
-    "name": "Syncytium",
-    "name_k": "융합체",
+    "name": "[Ep19] Syncytium",
+    "name_k": "[Ep19] 융합체",
     "description": "2 pieces : S.Matk + 15,\nincreases damage taken from all property by 15%.\nevery 3 enhancement rate,\nreduces damage taken from all property by 3%,\nincreases poison and ghost property magical damage by 4%.",
-    "description_k": "2개 : S.Matk + 15, \n모든 속성 공격에 대한 내성 15% 감소.\n3강화 당,\n모든 속성 공격에 대한 내성 3%씩 증가,\n독속성, 염속성 마법 데미지 4%씩 증가.",
+    "description_k": "2개: S.MATK + 15, 모든 속성 공격에 대한 내성 15% 감소. 3강화 당, 모든 속성 공격에 대한 내성 3%씩 증가, 독속성, 염속성 마법 데미지 4%씩 증가.",
     "script": {
       "sMatk": [
         "SET[2]15"
@@ -61,10 +1265,10 @@
   },
   "4000000003": {
     "id": 4000000003,
-    "name": "Predator",
-    "name_k": "포식자",
+    "name": "[Ep20] Predator",
+    "name_k": "[Ep20] 포식자",
     "description": "2 pieces : P.ATK + 20, increases damage taken from all property by 15%, \nevery 3 enhancement rate, reduces damage taken from all property by 2%, increases melee and long ranged physical damage by 4%.",
-    "description_k": "2개 : P.ATK + 20,\n모든 속성 공격에 대한 내성 15% 감소.\n3강화 당,\n모든 속성 공격에 대한 내성 2%씩 증가,\n근접 및 원거리 물리 데미지 4%씩 증가.",
+    "description_k": "2개: P.ATK + 20, 모든 속성 공격에 대한 내성 15% 감소. 3강화 당, 모든 속성 공격에 대한 내성 2% 증가, 근접 및 원거리 물리 데미지 4%씩 증가.",
     "script": {
       "pAtk": [
         "SET[2]20"
@@ -79,10 +1283,10 @@
   },
   "4000000004": {
     "id": 4000000004,
-    "name": "Frozen Horn",
-    "name_k": "얼어붙은 뿔",
+    "name": "[Ep21] Frozen Horn",
+    "name_k": "[Ep21] 얼어붙은 뿔",
     "description": "2 pieces : S.MATK + 20, every 3 enhancement rate, additional S.MATK + 4.\n5 pieces : Increases poison, earth, wind and water property magical damage by 25%, every 3 enhancement rate, increases poison, earth, wind and water property magical damage by additional 3%.",
-    "description_k": "2개 : S.MATK + 20. 3강화 당, S.MATK + 4씩 추가 증가.\n5개 : 독, 지, 풍, 수속성 마법 데미지 25% 증가. 3강화 당, 독, 지, 풍, 수속성 마법 데미지 3%씩 추가 증가.",
+    "description_k": "2개: S.MATK + 20.   3강화 당, S.MATK + 4씩 추가 증가.\n5개: 독, 지, 풍, 수속성 마법 데미지 25% 증가.   3강화 당, 독, 지, 풍, 수속성 마법 데미지 3%씩 추가 증가.",
     "script": {
       "sMatk": [
         "SET[2]20",
@@ -108,27 +1312,27 @@
   },
   "4000000005": {
     "id": 4000000005,
-    "name": "Encroachment",
-    "name_k": "잠식",
+    "name": "[Ep21] Encroachment",
+    "name_k": "[Ep21] 잠식",
     "description": "2 pieces : Increases physical damage against boss type enemies by 20%, increases physical damage against normal type enemies by 5%, every enhancement rate,\nincreases physical damage against normal and boss type enemies by additional 1%.",
-    "description_k": "2개 : 보스 등급 적에게 주는 물리 데미지 20% 증가, 일반 등급 적에게 주는 물리 데미지 5% 증가. 1강화 당, 일반 및 보스 등급 적에게 주는 물리 데미지 1%씩 추가 증가.",
+    "description_k": "2개: 보스 등급 적에게 주는 물리 데미지 20% 증가, 일반 등급 적에게 주는 물리 데미지 5% 증가.   1강화 당, 일반 및 보스 등급 적에게 주는  물리 데미지 1%씩 추가 증가.",
     "script": {
       "p_class_boss": [
         "SET[2]20",
-        "SET[1]1---1"
+        "SET[2]1---1"
       ],
       "p_class_normal": [
         "SET[2]5",
-        "SET[1]1---1"
+        "SET[2]1---1"
       ]
     }
   },
   "4000000006": {
     "id": 4000000006,
-    "name": "Footsteps of Dimension",
-    "name_k": "차원의 발걸음",
+    "name": "[Ch1] Footsteps of Dimension",
+    "name_k": "[Ch1] 차원의 발걸음",
     "description": "2 pieces : Increases physical / magical damage against monsters in Encroached Geffenia area by 10%, every 3 enhancement rate, increases physical / magical damage against monsters in Encroached Geffenia area by additional 3%.\n3 pieces : POW + 10, SPL + 10, CON + 10, CRT + 10. P.ATK, S.MATK + 15.\n5 pieces : MaxHP + 5%,  every 3 enhancement rate, additional MaxHP + 3%.",
-    "description_k": "2개 : 잠식된 게페니아 지역에 등장하는 몬스터에게 주는 물리/마법 데미지 10% 증가. 3강화 당, 잠식된 게페니아 지역에 등장하는 몬스터에게 주는 물리/마법 데미지 3%씩 추가 증가.\n3개 : POW + 10, SPL + 10, CON + 10, CRT + 10, P.ATK, S.MATK + 15.\n5개 : MHP + 5%. 3강화 당, MHP + 3%씩 추가 증가.",
+    "description_k": "2개: 잠식된 게페니아 지역에 등장하는 몬스터에게 주는 물리/마법 데미지 10% 증가.   3강화 당, 잠식된 게페니아 지역에 등장하는 몬스터에게 주는 물리/마법 데미지 3%씩 추가 증가.\n3개: POW + 10, SPL + 10, CON + 10, CRT + 10, P.ATK, S.MATK + 15.\n5개: MHP + 5%.   3강화 당, MHP + 3%씩 추가 증가.",
     "script": {
       "p_final": [
         "SET[2]SPAWN[ch1_gfn03]10",
@@ -156,7 +1360,7 @@
       "sMatk": [
         "SET[3]15"
       ],
-      "maxHp": [
+      "hpPercent": [
         "SET[5]5",
         "SET[5]3---3"
       ]
@@ -164,23 +1368,23 @@
   },
   "4000000007": {
     "id": 4000000007,
-    "name": "Working Group",
-    "name_k": "실무진",
-    "description": "2 pieces : MaxHP + 3%, every 5 enhancement rate, additional MaxHP + 5%.",
-    "description_k": "MHP + 3%. 5강화 당, MHP + 3%씩 추가 증가.",
+    "name": "[Ep21] Working Group",
+    "name_k": "[Ep21] 실무진",
+    "description": "2 pieces: Max HP + 3%, plus 3% per 5 enhancement levels.",
+    "description_k": "2개: MHP + 3%.   5강화 당, MHP + 3%씩 추가 증가.",
     "script": {
       "hpPercent": [
         "SET[2]3",
-        "SET[2]5---5"
+        "SET[2]5---3"
       ]
     }
   },
   "4000000008": {
     "id": 4000000008,
-    "name": "Company",
-    "name_k": "집단",
-    "description": "2 pieces : Increases melee / long ranged physical damage by 6%, every 3 enhancement rate, increases long ranged physical damage by additional 1%.\n4 pieces : P.ATK + 20, increases melee / long ranged physical damage by additional 4%.\n6 pieces : CRI + 15, increases critical damage by 35%, every 3 enhancement rate, increases critical damage by additional 5%.",
-    "description_k": "2개 : 근접/원거리 물리 데미지 6% 증가. 3강화 당, 근접/원거리 물리 데미지 1%씩 추가 증가.\n4개 : P.ATK + 20, 근접/원거리 물리 데미지 4% 추가 증가.\n6개 : CRI + 15, 크리티컬 데미지 35% 증가. 3강화 당, 크리티컬 데미지 5%씩 추가 증가.",
+    "name": "[Ep21] Company",
+    "name_k": "[Ep21] 집단",
+    "description": "2 pieces : Increases melee / long ranged physical damage by 6%, every 3 enhancement rate, increases melee and long ranged physical damage by additional 1%.\n4 pieces : P.ATK + 20, increases melee / long ranged physical damage by additional 4%.\n6 pieces : CRI + 15, increases critical damage by 35%, every 3 enhancement rate, increases critical damage by additional 5%.",
+    "description_k": "2개: 근접/원거리 물리 데미지 6% 증가.   3강화 당, 근접/원거리 물리 데미지 1%씩 추가 증가.\n4개: P.ATK + 20. 근접/원거리 물리 데미지 4% 추가 증가.\n6개: CRI + 15, 크리티컬 데미지 35% 증가.   3강화 당, 크리티컬 데미지 5%씩 추가 증가. ",
     "script": {
       "melee": [
         "SET[2]6",
