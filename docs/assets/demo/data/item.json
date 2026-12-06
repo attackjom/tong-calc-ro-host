@@ -70939,6 +70939,111 @@
       ]
     }
   },
+  "103653": {
+    "id": 103653,
+    "aegisName": "E_Meat_Sandwich",
+    "flavorText": null,
+    "name": "Thick Meat Sandwich",
+    "unidName": null,
+    "resName": "E_Meat_Sandwich",
+    "unidResName": null,
+    "description": "A thick sandwich packed with grilled meat.\n^ffffff_^000000\nFor 15 minutes, increases physical and magical damage against enemies of all sizes and properties by 10%.\n^ffffff_^000000\n^ff0000(This item will be removed when the event ends.)^000000\nWeight: ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 3333,
+    "itemSubTypeId": 768,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "script": {
+      "p_size_all": [
+        "10"
+      ],
+      "m_size_all": [
+        "10"
+      ],
+      "p_element_all": [
+        "10"
+      ],
+      "m_element_all": [
+        "10"
+      ]
+    }
+  },
+  "103654": {
+    "id": 103654,
+    "aegisName": "E_Vin_Chaud",
+    "flavorText": null,
+    "name": "Hot Mulled Wine",
+    "unidName": null,
+    "resName": "E_Vin_Chaud",
+    "unidResName": null,
+    "description": "A warm, fragrant drink to ward off the cold.\n^ffffff_^000000\nFor 15 minutes, ATK and MATK +10%, melee and ranged physical damage +10%, and magic damage of all elements +10%.\n^ffffff_^000000\n^ff0000(This item will be removed when the event ends.)^000000\nWeight: ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 3333,
+    "itemSubTypeId": 768,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "script": {
+      "atkPercent": [
+        "10"
+      ],
+      "matkPercent": [
+        "10"
+      ],
+      "melee": [
+        "10"
+      ],
+      "range": [
+        "10"
+      ],
+      "m_my_element_all": [
+        "10"
+      ]
+    }
+  },
+  "103655": {
+    "id": 103655,
+    "aegisName": "E_Egg_Nog",
+    "flavorText": null,
+    "name": "Creamy Eggnog",
+    "unidName": null,
+    "resName": "E_Egg_Nog",
+    "unidResName": null,
+    "description": "A warm winter drink made with eggs.\n^ffffff_^000000\nFor 15 minutes, Max HP and Max SP +10%, and variable cast time -10%.\n^ffffff_^000000\n^ff0000(This item will be removed when the event ends.)^000000\nWeight: ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 3333,
+    "itemSubTypeId": 768,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "script": {
+      "hpPercent": [
+        "10"
+      ],
+      "spPercent": [
+        "10"
+      ],
+      "vct": [
+        "10"
+      ]
+    }
+  },
   "103428": {
     "id": 103428,
     "aegisName": "24_A_Ev_Docu",
