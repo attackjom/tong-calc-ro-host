@@ -27945,7 +27945,7 @@
       "elementName": "Dark 3",
       "elementShortName": "Dark",
       "scaleName": "Medium",
-      "raceName": "DemiHumanan"
+      "raceName": "DemiHuman"
     }
   },
   "22883": {
@@ -28495,7 +28495,7 @@
       "elementName": "Ghost 2",
       "elementShortName": "Ghost",
       "scaleName": "Large",
-      "raceName": "DemiHumanan"
+      "raceName": "DemiHuman"
     }
   },
   "22893": {
@@ -28605,7 +28605,7 @@
       "elementName": "Ghost 1",
       "elementShortName": "Ghost",
       "scaleName": "Large",
-      "raceName": "DemiHumanan"
+      "raceName": "DemiHuman"
     }
   },
   "22895": {
@@ -29650,7 +29650,7 @@
       "elementName": "Holy 2",
       "elementShortName": "Holy",
       "scaleName": "Medium",
-      "raceName": "DemiHumanan"
+      "raceName": "DemiHuman"
     }
   },
   "22914": {
@@ -29760,7 +29760,7 @@
       "elementName": "Holy 1",
       "elementShortName": "Holy",
       "scaleName": "Medium",
-      "raceName": "DemiHumanan"
+      "raceName": "DemiHuman"
     }
   },
   "22916": {
@@ -29815,7 +29815,7 @@
       "elementName": "Holy 2",
       "elementShortName": "Holy",
       "scaleName": "Medium",
-      "raceName": "DemiHumanan"
+      "raceName": "DemiHuman"
     }
   },
   "22917": {
@@ -29980,7 +29980,7 @@
       "elementName": "Neutral 2",
       "elementShortName": "Neutral",
       "scaleName": "Large",
-      "raceName": "DemiHumanan"
+      "raceName": "DemiHuman"
     }
   },
   "22920": {
@@ -30970,7 +30970,7 @@
       "elementName": "Undead 1",
       "elementShortName": "Undead",
       "scaleName": "Medium",
-      "raceName": "DemiHumanan"
+      "raceName": "DemiHuman"
     }
   },
   "22938": {
