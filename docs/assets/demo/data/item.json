@@ -254498,7 +254498,7 @@
       "chance__cd__Eternal Slash": [
         "GRADE[me==A]12===0.15"
       ],
-      "chance__Cross Slash": [
+      "chance__Cross Slash SHC": [
         "GRADE[me==A]REFINE[12]1---3"
       ]
     }
@@ -309354,7 +309354,7 @@
         "7===15",
         "9===15"
       ],
-      "Cross Slash": [
+      "Cross Slash SHC": [
         "7===20",
         "12===20",
         "GRADE[me==B]===15"
