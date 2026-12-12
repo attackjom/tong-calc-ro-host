@@ -297761,19 +297761,19 @@
         "EQUIP[Speed Master Shoes Shadow]REFINE[shadowArmor,shadowBoot==18]===50"
       ],
       "p_size_all": [
-        "EQUIP[Speed Master Shoes Shadow&&Master Shield Shadow]===5"
+        "EQUIP[Speed Master Shoes Shadow&&Master Shadow Shield]===5"
       ],
       "m_size_all": [
-        "EQUIP[Speed Master Shoes Shadow&&Master Shield Shadow]===5"
+        "EQUIP[Speed Master Shoes Shadow&&Master Shadow Shield]===5"
       ],
       "acd": [
-        "EQUIP[Speed Master Shoes Shadow&&Master Shield Shadow]===5"
+        "EQUIP[Speed Master Shoes Shadow&&Master Shadow Shield]===5"
       ],
       "pene_res": [
-        "EQUIP[Speed Master Shoes Shadow&&Master Shield Shadow]REFINE[shadowArmor,shadowBoot,shadowShield==27]===10"
+        "EQUIP[Speed Master Shoes Shadow&&Master Shadow Shield]REFINE[shadowArmor,shadowBoot,shadowShield==27]===10"
       ],
       "pene_mres": [
-        "EQUIP[Speed Master Shoes Shadow&&Master Shield Shadow]REFINE[shadowArmor,shadowBoot,shadowShield==27]===10"
+        "EQUIP[Speed Master Shoes Shadow&&Master Shadow Shield]REFINE[shadowArmor,shadowBoot,shadowShield==27]===10"
       ]
     }
   },
@@ -297875,19 +297875,19 @@
         "EQUIP[Speed Master Pendant Shadow]REFINE[shadowEarring,shadowPendant==18]===50"
       ],
       "p_size_all": [
-        "EQUIP[Speed Master Pendant Shadow&&Master Weapon Shadow]===5"
+        "EQUIP[Speed Master Pendant Shadow&&Master Shadow Weapon]===5"
       ],
       "m_size_all": [
-        "EQUIP[Speed Master Pendant Shadow&&Master Weapon Shadow]===5"
+        "EQUIP[Speed Master Pendant Shadow&&Master Shadow Weapon]===5"
       ],
       "acd": [
-        "EQUIP[Speed Master Pendant Shadow&&Master Weapon Shadow]===5"
+        "EQUIP[Speed Master Pendant Shadow&&Master Shadow Weapon]===5"
       ],
       "pene_res": [
-        "EQUIP[Speed Master Pendant Shadow&&Master Weapon Shadow]REFINE[shadowEarring,shadowPendant,shadowWeapon==27]===10"
+        "EQUIP[Speed Master Pendant Shadow&&Master Shadow Weapon]REFINE[shadowEarring,shadowPendant,shadowWeapon==27]===10"
       ],
       "pene_mres": [
-        "EQUIP[Speed Master Pendant Shadow&&Master Weapon Shadow]REFINE[shadowEarring,shadowPendant,shadowWeapon==27]===10"
+        "EQUIP[Speed Master Pendant Shadow&&Master Shadow Weapon]REFINE[shadowEarring,shadowPendant,shadowWeapon==27]===10"
       ]
     }
   },
