@@ -254349,9 +254349,6 @@
       "Energy Cannonade": [
         "12===20"
       ],
-      "cd__Spark Blaster": [
-        "GRADE[me==A]12===0.15"
-      ],
       "chance__hitDmg": [
         "REFINE[12]GRADE[me==A]===20"
       ],
