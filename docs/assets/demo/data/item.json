@@ -292678,11 +292678,11 @@
     "id": 315706,
     "aegisName": "TR_Soul_FF",
     "flavorText": null,
-    "name": "Troubadour & Trouvere Soul (Fuga de Fleche)",
+    "name": "Troubadour & Trouvere Soul (Fugue Des Fleches)",
     "unidName": null,
     "resName": "Wolf_Orb_Caster_1",
     "unidResName": null,
-    "description": "Increases Fuga de Fleche damage by 2%.\nFor every 2 refine levels, additionally increases Fuga de Fleche damage by 1%.",
+    "description": "Increases Fugue Des Fleches damage by 2%.\nFor every 2 refine levels, additionally increases Fugue Des Fleches damage by 1%.",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -292695,7 +292695,7 @@
     "compositionPos": 65535,
     "canGrade": false,
     "script": {
-      "Fuga de Fleche": [
+      "Fugue Des Fleches": [
         "2",
         "2---1"
       ]
@@ -296120,11 +296120,11 @@
     "id": 315405,
     "aegisName": "Glacier_F_Orb_224",
     "flavorText": null,
-    "name": "Glacier Power (Fuga de Fleche)",
+    "name": "Glacier Power (Fugue Des Fleches)",
     "unidName": null,
     "resName": "Glacier_F_Orb_1",
     "unidResName": null,
-    "description": "Increases Fuga de Fleche damage by 10%.\nFor every 4 refine levels, increases Fuga de Fleche damage by 5%.\nAt refine level 9, additionally increases Fuga de Fleche damage by 10%.",
+    "description": "Increases Fugue Des Fleches damage by 10%.\nFor every 4 refine levels, increases Fugue Des Fleches damage by 5%.\nAt refine level 9, additionally increases Fugue Des Fleches damage by 10%.",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -296137,7 +296137,7 @@
     "compositionPos": 65535,
     "canGrade": false,
     "script": {
-      "Fuga de Fleche": [
+      "Fugue Des Fleches": [
         "10",
         "4---5",
         "9===10"
@@ -303419,7 +303419,7 @@
     "unidName": null,
     "resName": "Ritmica",
     "unidResName": null,
-    "description": "A whip made for combat training.\nATK + 5%. Increases Fuga de Fleche damage by 15%.\nEvery 2 refine levels, ATK + 10.\nAt refine +7, increases hit physical damage by 10%.\nAt refine +9, increases Fuga de Fleche damage by an additional 25%.\nAt refine +11, reduces variable cast time by 10% and increases ranged physical damage by 25%.\nAt refine +12, increases hit physical damage by an additional 15% and Rose Blossom damage by 25%.\n\nWhen equipped with Blue Flame Magical Armor, increases ranged physical damage and hit physical damage by 15%. If the weapon is refined to +12 or higher, increases Rose Blossom damage by 10% and Fuga de Fleche damage by 15%.\n\nWhen equipped with Flame Flower Magical Armor, increases ranged physical damage and hit physical damage by 20%. Every 2 weapon refine levels, ATK + 1%, ATK + 12, and Fuga de Fleche damage + 4%. If the armor is refined to +12 or higher, increases Rose Blossom damage by 25% and reduces Fuga de Fleche cooldown by 0.25 seconds.\n\n^CC3D3D[Bonus by Grade]^000000\n[Grade D] P.ATK + 3, CON + 3.\n[Grade C] Increases ranged physical damage by 15%.\n[Grade B] Increases Fuga de Fleche damage by 15%.\n[Grade A] Reduces Rose Blossom cooldown by 0.15 seconds.\nClass: ^777777Whip^000000 ATK: ^777777210^000000\nWeight: ^777777180^000000\nWeapon Level: ^7777775^000000\nRequired Level: ^777777235^000000\nJobs: ^777777Trouvere^000000",
+    "description": "A whip made for combat training.\nATK + 5%. Increases Fugue Des Fleches damage by 15%.\nEvery 2 refine levels, ATK + 10.\nAt refine +7, increases hit physical damage by 10%.\nAt refine +9, increases Fugue Des Fleches damage by an additional 25%.\nAt refine +11, reduces variable cast time by 10% and increases ranged physical damage by 25%.\nAt refine +12, increases hit physical damage by an additional 15% and Rose Blossom damage by 25%.\n\nWhen equipped with Blue Flame Magical Armor, increases ranged physical damage and hit physical damage by 15%. If the weapon is refined to +12 or higher, increases Rose Blossom damage by 10% and Fugue Des Fleches damage by 15%.\n\nWhen equipped with Flame Flower Magical Armor, increases ranged physical damage and hit physical damage by 20%. Every 2 weapon refine levels, ATK + 1%, ATK + 12, and Fugue Des Fleches damage + 4%. If the armor is refined to +12 or higher, increases Rose Blossom damage by 25% and reduces Fugue Des Fleches cooldown by 0.25 seconds.\n\n^CC3D3D[Bonus by Grade]^000000\n[Grade D] P.ATK + 3, CON + 3.\n[Grade C] Increases ranged physical damage by 15%.\n[Grade B] Increases Fugue Des Fleches damage by 15%.\n[Grade A] Reduces Rose Blossom cooldown by 0.15 seconds.\nClass: ^777777Whip^000000 ATK: ^777777210^000000\nWeight: ^777777180^000000\nWeapon Level: ^7777775^000000\nRequired Level: ^777777235^000000\nJobs: ^777777Trouvere^000000",
     "slots": 2,
     "itemTypeId": 1,
     "itemSubTypeId": 270,
@@ -303443,7 +303443,7 @@
         "2---10",
         "EQUIP[Flame Flower Magical Armor]REFINE[weapon==2]---12"
       ],
-      "Fuga de Fleche": [
+      "Fugue Des Fleches": [
         "15",
         "9===25",
         "EQUIP[Blue Flame Magical Armor]REFINE[weapon==12]===15",
@@ -303492,7 +303492,7 @@
     "unidName": null,
     "resName": "Harmonic_Harp",
     "unidResName": null,
-    "description": "A harp made for combat training.\nATK + 5%. Increases Fuga de Fleche damage by 15%.\nEvery 2 refine levels, ATK + 10.\nAt refine +7, increases hit physical damage by 10%.\nAt refine +9, increases Fuga de Fleche damage by an additional 25%.\nAt refine +11, reduces variable cast time by 10% and increases ranged physical damage by 25%.\nAt refine +12, increases hit physical damage by an additional 15% and Rose Blossom damage by 25%.\n\nWhen equipped with Blue Flame Magical Armor, increases ranged physical damage and hit physical damage by 15%. If the weapon is refined to +12 or higher, increases Rose Blossom damage by 10% and Fuga de Fleche damage by 15%.\n\nWhen equipped with Flame Flower Magical Armor, increases ranged physical damage and hit physical damage by 20%. Every 2 weapon refine levels, ATK + 1%, ATK + 12, and Fuga de Fleche damage + 4%. If the armor is refined to +12 or higher, increases Rose Blossom damage by 25% and reduces Fuga de Fleche cooldown by 0.25 seconds.\n\n^CC3D3D[Bonus by Grade]^000000\n[Grade D] P.ATK + 3, CON + 3.\n[Grade C] Increases ranged physical damage by 15%.\n[Grade B] Increases Fuga de Fleche damage by 15%.\n[Grade A] Reduces Rose Blossom cooldown by 0.15 seconds.\nClass: ^777777Musical Instrument^000000 ATK: ^777777210^000000\nWeight: ^777777200^000000\nWeapon Level: ^7777775^000000\nRequired Level: ^777777235^000000\nJobs: ^777777Troubadour^000000",
+    "description": "A harp made for combat training.\nATK + 5%. Increases Fugue Des Fleches damage by 15%.\nEvery 2 refine levels, ATK + 10.\nAt refine +7, increases hit physical damage by 10%.\nAt refine +9, increases Fugue Des Fleches damage by an additional 25%.\nAt refine +11, reduces variable cast time by 10% and increases ranged physical damage by 25%.\nAt refine +12, increases hit physical damage by an additional 15% and Rose Blossom damage by 25%.\n\nWhen equipped with Blue Flame Magical Armor, increases ranged physical damage and hit physical damage by 15%. If the weapon is refined to +12 or higher, increases Rose Blossom damage by 10% and Fugue Des Fleches damage by 15%.\n\nWhen equipped with Flame Flower Magical Armor, increases ranged physical damage and hit physical damage by 20%. Every 2 weapon refine levels, ATK + 1%, ATK + 12, and Fugue Des Fleches damage + 4%. If the armor is refined to +12 or higher, increases Rose Blossom damage by 25% and reduces Fugue Des Fleches cooldown by 0.25 seconds.\n\n^CC3D3D[Bonus by Grade]^000000\n[Grade D] P.ATK + 3, CON + 3.\n[Grade C] Increases ranged physical damage by 15%.\n[Grade B] Increases Fugue Des Fleches damage by 15%.\n[Grade A] Reduces Rose Blossom cooldown by 0.15 seconds.\nClass: ^777777Musical Instrument^000000 ATK: ^777777210^000000\nWeight: ^777777200^000000\nWeapon Level: ^7777775^000000\nRequired Level: ^777777235^000000\nJobs: ^777777Troubadour^000000",
     "slots": 2,
     "itemTypeId": 1,
     "itemSubTypeId": 269,
@@ -303516,7 +303516,7 @@
         "2---10",
         "EQUIP[Flame Flower Magical Armor]REFINE[weapon==2]---12"
       ],
-      "Fuga de Fleche": [
+      "Fugue Des Fleches": [
         "15",
         "9===25",
         "EQUIP[Blue Flame Magical Armor]REFINE[weapon==12]===15",
@@ -309031,7 +309031,7 @@
     "unidName": null,
     "resName": "Obsidian_Guitar",
     "unidResName": null,
-    "description": "A black guitar found in another dimension, said to be made from obsidian blended with various magic stones.\n\nRanged physical damage + 10%; Fuga de Fleche damage + 15%.\nEvery 3 refine levels: ATK + 25; ATK + 1%; Fuga de Fleche damage + 5%.\nAt refine +7: Variable cast time - 5%; Rose Blossom damage + 25%.\nAt refine +9: P.ATK + 7; Hit physical damage + 20%.\nAt refine +12: Fuga de Fleche damage + 25%; Rose Blossom damage + 25%.\nAt refine +12 and Grade A or higher: Fuga de Fleche cooldown - 0.3 seconds.\nAt refine +12 and Grade A or higher, casting Fuga de Fleche also casts Rose Blossom Lv4 if Rose Blossom is learned at Lv5 or higher.\n\n[Bonus by Grade]\n[Grade D] Ranged physical damage + 10%; Rose Blossom damage + 10%.\n[Grade C] Variable cast time - 10%; Hit physical damage + 15%.\n[Grade B] Fuga de Fleche damage + 15%.\n[Grade A] P.ATK + 10; Perfect Hit + 15%.\n\nClass: Musical Instrument. ATK: 260.\nWeight: 220.\nWeapon Level: 5.\nRequired Level: 265.\nJobs: Troubadour.",
+    "description": "A black guitar found in another dimension, said to be made from obsidian blended with various magic stones.\n\nRanged physical damage + 10%; Fugue Des Fleches damage + 15%.\nEvery 3 refine levels: ATK + 25; ATK + 1%; Fugue Des Fleches damage + 5%.\nAt refine +7: Variable cast time - 5%; Rose Blossom damage + 25%.\nAt refine +9: P.ATK + 7; Hit physical damage + 20%.\nAt refine +12: Fugue Des Fleches damage + 25%; Rose Blossom damage + 25%.\nAt refine +12 and Grade A or higher: Fugue Des Fleches cooldown - 0.3 seconds.\nAt refine +12 and Grade A or higher, casting Fugue Des Fleches also casts Rose Blossom Lv4 if Rose Blossom is learned at Lv5 or higher.\n\n[Bonus by Grade]\n[Grade D] Ranged physical damage + 10%; Rose Blossom damage + 10%.\n[Grade C] Variable cast time - 10%; Hit physical damage + 15%.\n[Grade B] Fugue Des Fleches damage + 15%.\n[Grade A] P.ATK + 10; Perfect Hit + 15%.\n\nClass: Musical Instrument. ATK: 260.\nWeight: 220.\nWeapon Level: 5.\nRequired Level: 265.\nJobs: Troubadour.",
     "slots": 2,
     "itemTypeId": 1,
     "itemSubTypeId": 269,
@@ -309051,7 +309051,7 @@
         "10",
         "GRADE[me==D]===10"
       ],
-      "Fuga de Fleche": [
+      "Fugue Des Fleches": [
         "15",
         "3---5",
         "12===25",
@@ -309097,7 +309097,7 @@
     "unidName": null,
     "resName": "Aragna_Fune",
     "unidResName": null,
-    "description": "A whip found in another dimension. It resembles a toy, but its resilient cord and hard spider-shaped weight make it well suited to physical attacks.\n\nRanged physical damage + 10%; Fuga de Fleche damage + 15%.\nEvery 3 refine levels: ATK + 25; ATK + 1%; Fuga de Fleche damage + 5%.\nAt refine +7: Variable cast time - 5%; Rose Blossom damage + 25%.\nAt refine +9: P.ATK + 7; Hit physical damage + 20%.\nAt refine +12: Fuga de Fleche damage + 25%; Rose Blossom damage + 25%.\nAt refine +12 and Grade A or higher: Fuga de Fleche cooldown - 0.3 seconds.\nAt refine +12 and Grade A or higher, casting Fuga de Fleche also casts Rose Blossom Lv4 if Rose Blossom is learned at Lv5 or higher.\n\n[Bonus by Grade]\n[Grade D] Ranged physical damage + 10%; Rose Blossom damage + 10%.\n[Grade C] Variable cast time - 10%; Hit physical damage + 15%.\n[Grade B] Fuga de Fleche damage + 15%.\n[Grade A] P.ATK + 10; Perfect Hit + 15%.\n\nClass: Whip. ATK: 260.\nWeight: 200.\nWeapon Level: 5.\nRequired Level: 265.\nJobs: Trouvere.",
+    "description": "A whip found in another dimension. It resembles a toy, but its resilient cord and hard spider-shaped weight make it well suited to physical attacks.\n\nRanged physical damage + 10%; Fugue Des Fleches damage + 15%.\nEvery 3 refine levels: ATK + 25; ATK + 1%; Fugue Des Fleches damage + 5%.\nAt refine +7: Variable cast time - 5%; Rose Blossom damage + 25%.\nAt refine +9: P.ATK + 7; Hit physical damage + 20%.\nAt refine +12: Fugue Des Fleches damage + 25%; Rose Blossom damage + 25%.\nAt refine +12 and Grade A or higher: Fugue Des Fleches cooldown - 0.3 seconds.\nAt refine +12 and Grade A or higher, casting Fugue Des Fleches also casts Rose Blossom Lv4 if Rose Blossom is learned at Lv5 or higher.\n\n[Bonus by Grade]\n[Grade D] Ranged physical damage + 10%; Rose Blossom damage + 10%.\n[Grade C] Variable cast time - 10%; Hit physical damage + 15%.\n[Grade B] Fugue Des Fleches damage + 15%.\n[Grade A] P.ATK + 10; Perfect Hit + 15%.\n\nClass: Whip. ATK: 260.\nWeight: 200.\nWeapon Level: 5.\nRequired Level: 265.\nJobs: Trouvere.",
     "slots": 2,
     "itemTypeId": 1,
     "itemSubTypeId": 270,
@@ -309117,7 +309117,7 @@
         "10",
         "GRADE[me==D]===10"
       ],
-      "Fuga de Fleche": [
+      "Fugue Des Fleches": [
         "15",
         "3---5",
         "12===25",
