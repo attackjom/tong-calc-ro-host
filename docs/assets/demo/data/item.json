@@ -303470,7 +303470,7 @@
         "EQUIP[Blue Flame Magical Armor]REFINE[weapon==12]===10",
         "EQUIP[Flame Flower Magical Armor]REFINE[armor==12]===25"
       ],
-      "cd__Fuga de Fleche": [
+      "cd__Fugue Des Fleches": [
         "EQUIP[Flame Flower Magical Armor]REFINE[armor==12]===0.25"
       ],
       "pAtk": [
@@ -303543,7 +303543,7 @@
         "EQUIP[Blue Flame Magical Armor]REFINE[weapon==12]===10",
         "EQUIP[Flame Flower Magical Armor]REFINE[armor==12]===25"
       ],
-      "cd__Fuga de Fleche": [
+      "cd__Fugue Des Fleches": [
         "EQUIP[Flame Flower Magical Armor]REFINE[armor==12]===0.25"
       ],
       "pAtk": [
@@ -309080,7 +309080,7 @@
         "9===20",
         "GRADE[me==C]===15"
       ],
-      "cd__Fuga de Fleche": [
+      "cd__Fugue Des Fleches": [
         "GRADE[me==A]REFINE[12]===0.3"
       ],
       "perfectHit": [
@@ -309146,7 +309146,7 @@
         "9===20",
         "GRADE[me==C]===15"
       ],
-      "cd__Fuga de Fleche": [
+      "cd__Fugue Des Fleches": [
         "GRADE[me==A]REFINE[12]===0.3"
       ],
       "perfectHit": [
